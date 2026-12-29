@@ -1,5 +1,7 @@
 # Naše knížky
 
+**Přesunuto do [Knihovny](https://github.com/dominikzaoral/knihovna).** Tenhle repozitář už jen přesměrovává staré odkazy, data ani kód tady neupravovat.
+
 Online katalog domácí knihovny: police, karty, seznam, přání, podrobnosti, filtry a výběr knížky ke čtení.
 Statická stránka pro GitHub Pages, bez serveru a bez sestavování.
 
