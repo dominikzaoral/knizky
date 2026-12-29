@@ -3605,5 +3605,22 @@
   "umisteni": "Pracovna, nižší police, 5. zleva: Sci-fi",
   "popis": "Posádka rakety letí rozbít kometu, která ohrožuje Zemi, a pak měsíce hledá cestu domů.",
   "pridano": "2026-12-29"
+ },
+ {
+  "id": "bonsaje-z-domacich-drevin",
+  "nazev": "Bonsaje z domácích dřevin",
+  "autor": "Wolfgang Kohlhepp",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 12,
+  "stran": 112,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
+  "popis": "Jak vypěstovat a tvarovat bonsaj ze stromů a keřů, které u nás běžně rostou.",
+  "pridano": "2026-12-29"
  }
 ]
