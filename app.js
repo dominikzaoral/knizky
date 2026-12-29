@@ -18,8 +18,8 @@ const STAV = {prectena: 'Přečtená', rozectena: 'Rozečtená', chci: 'Chceme p
 const pref = {get(k) { try { return localStorage.getItem('knizky.' + k); } catch { return null; } },
   set(k, v) { try { v == null ? localStorage.removeItem('knizky.' + k) : localStorage.setItem('knizky.' + k, v); } catch {} }};
 
-let knihy = [], videt = [], chyba = '';
-let pohled = ['police', 'karty', 'seznam'].includes(pref.get('pohled')) ? pref.get('pohled') : 'police';
+let knihy = [], vyber = [], videt = [], chyba = '';   // všechny záznamy, knihovna nebo přání podle pohledu, po filtrech
+let pohled = ['police', 'karty', 'seznam', 'prani'].includes(pref.get('pohled')) ? pref.get('pohled') : 'police';
 const nahledy = {};   // čerstvě nahrané fotky, než je GitHub Pages zveřejní
 
 const hash = s => [...String(s)].reduce((a, c) => (a * 31 + c.codePointAt(0)) >>> 0, 7);
@@ -41,6 +41,7 @@ const podleAutora = (a, b) => !a.autor - !b.autor || cs(prijmeni(a), prijmeni(b)
   || cs(a.serie || a.nazev, b.serie || b.nazev) || (a.dil || 0) - (b.dil || 0);
 const RAZENI = {
   autor: podleAutora, nazev: () => 0,
+  misto: (a, b) => !a.umisteni - !b.umisteni || cs(a.umisteni, b.umisteni) || podleAutora(a, b),
   hodnoceni: (a, b) => (b.hodnoceni || 0) - (a.hodnoceni || 0),
   stran: (a, b) => (a.stran || 99999) - (b.stran || 99999),
   rok: (a, b) => (b.rok || 0) - (a.rok || 0),
@@ -48,11 +49,11 @@ const RAZENI = {
 
 function filtruj() {
   const slova = bez($('f-text').value).split(/\s+/).filter(Boolean), z = $('f-zanr').value, v = +$('f-vek').value,
-    c = $('f-stav').value, m = $('f-misto').value, r = RAZENI[$('f-razeni').value] || podleAutora;
-  videt = knihy.filter(k => {
+    c = pohled === 'prani' ? '' : $('f-stav').value, m = $('f-misto').value, r = RAZENI[$('f-razeni').value] || podleAutora;
+  videt = vyber.filter(k => {
     const text = bez([k.nazev, k.original, k.autor, k.ilustrator, k.serie, k.vydavatel, k.isbn, ...(k.zanr || [])].join(' '));
     return slova.every(s => text.includes(s)) && (!z || (k.zanr || []).includes(z)) && (!v || k.vek <= v)
-      && (!c || (c === 'ne' ? k.stav !== 'prectena' : k.stav === c)) && (!m || k.umisteni === m);
+      && (!c || (c === 'ne' ? k.stav !== 'prectena' : k.stav === c)) && (!m || `${k.umisteni}, `.startsWith(m + ', '));
   }).sort((a, b) => r(a, b) || cs(a.nazev, b.nazev));
   $('zrus').hidden = !(slova.length || z || v || c || m);
 }
@@ -67,15 +68,24 @@ const seznam = () => `<table><thead><tr><th>Knížka</th><th>Autor</th><th class
   <tbody>${videt.map(k => `<tr data-id="${esc(k.id)}"><td><button data-id="${esc(k.id)}">${esc(k.nazev)}</button>${k.pujceno ? ' <span class="tag">Půjčená</span>' : ''}</td><td>${esc(k.autor)}</td>
   <td class="opt">${esc(dilu(k))}</td><td class="opt">${esc((k.zanr || []).join(', '))}</td><td class="opt num">${k.stran ? +k.stran : ''}</td><td class="opt">${STAV[k.stav] || ''}</td></tr>`).join('')}</tbody></table>`;
 
+// Přání: odkaz a poznámka jsou vidět rovnou, ať se podle seznamu dá vybírat dárek.
+const prani = () => `<div class="prani">${videt.map(k => `<article data-id="${esc(k.id)}">${obal(k)}<div><button data-id="${esc(k.id)}"><h3>${esc(k.nazev)}</h3></button>
+  <p>${esc(k.autor)}${k.serie ? `<br>${esc(dilu(k))}` : ''}</p>${k.poznamka || k.popis ? `<p class="pre">${esc(k.poznamka || k.popis)}</p>` : ''}
+  ${web(k.odkaz) ? `<a href="${esc(web(k.odkaz))}" target="_blank" rel="noopener">Odkaz na knížku</a>` : ''}</div></article>`).join('')}</div>`;
+
 function kresli() {
+  const jePrani = pohled === 'prani';
+  vyber = knihy.filter(k => !!k.prani === jePrani);
   filtruj();
   document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === pohled));
-  $('pocet').textContent = chyba ? '' : videt.length === knihy.length ? knizek(knihy.length) : `${videt.length} z ${knihy.length}`;
-  $('losuj').disabled = !videt.length;
+  $('pocet').textContent = chyba ? '' : videt.length !== vyber.length ? `${videt.length} z ${vyber.length}` : jePrani ? `${vyber.length} přání` : knizek(vyber.length);
+  $('losuj').disabled = !videt.length; $('losuj').hidden = $('f-stav').closest('label').hidden = jePrani;
+  $('nova').textContent = jePrani ? 'Přidat přání' : 'Přidat knížku';
   $('obsah').innerHTML = chyba ? `<div class="empty"><h2>Katalog se nenačetl</h2><p>${esc(chyba)}</p></div>`
-    : !knihy.length ? `<div class="empty"><h2>Knihovna zatím čeká na první knížku</h2><p>Knížky se přidávají ve Správě katalogu dole na stránce. Jak bude katalog vypadat plný, ukazuje <a href="?ukazka">ukázková knihovna</a>.</p></div>`
+    : !vyber.length && jePrani ? `<div class="empty"><h2>Zatím si nic nepřejeme</h2><p>Až nás nějaká knížka zaujme, objeví se tady.${window.sprava?.zapnuta ? ' Přidáš ji tlačítkem Přidat přání dole na stránce.' : ''}</p></div>`
+    : !vyber.length ? `<div class="empty"><h2>Knihovna zatím čeká na první knížku</h2><p>Knížky se přidávají ve Správě katalogu dole na stránce. Jak bude katalog vypadat plný, ukazuje <a href="?ukazka">ukázková knihovna</a>.</p></div>`
     : !videt.length ? `<div class="empty"><h2>Tomuhle nic neodpovídá</h2><p>Zkus jiný žánr nebo kratší hledaný text, případně zrušit filtry.</p></div>`
-    : {police, karty, seznam}[pohled]();
+    : {police, karty, seznam, prani}[pohled]();
 }
 function moznosti(select, vse, hodnoty) {
   const byla = select.value, h = [...new Set(hodnoty.filter(Boolean))].sort(cs);
@@ -85,8 +95,14 @@ function moznosti(select, vse, hodnoty) {
 }
 function nastav(data) {
   knihy = data.filter(k => k && k.id && k.nazev); chyba = '';
-  moznosti($('f-zanr'), 'Všechny', knihy.flatMap(k => k.zanr || []));
-  moznosti($('f-misto'), 'Kdekoli', knihy.map(k => k.umisteni));
+  prepni(pohled);
+}
+function prepni(p) {
+  pohled = p;
+  const v = knihy.filter(k => !!k.prani === (p === 'prani'));
+  moznosti($('f-zanr'), 'Všechny', v.flatMap(k => k.zanr || []));
+  // „Pracovna, vyšší police, 5. zleva: …“ se nabízí jako celá místnost a jako police
+  moznosti($('f-misto'), 'Kdekoli', v.flatMap(k => { const c = (k.umisteni || '').split(', '); return [c[0], c.slice(0, 2).join(', ')]; }));
   kresli();
 }
 
@@ -94,29 +110,32 @@ function detail(id) {
   const d = $('detail'), k = knihy.find(x => x.id === id);
   if (!k) { if (d.open) d.close(); return; }
   const i = videt.indexOf(k), serie = k.serie ? knihy.filter(x => x.serie === k.serie).sort((a, b) => (a.dil || 0) - (b.dil || 0)) : [];
-  const radky = [['Čtení', STAV[k.stav]], ['Naše hodnocení', k.hodnoceni && `${k.hodnoceni} z 10`], ['Žánr', (k.zanr || []).join(', ')], ['Věk', k.vek && `od ${k.vek} let`],
-    ['Počet stran', k.stran], ['Ilustrace', k.ilustrator], ['Vydavatel', k.vydavatel], ['Rok vydání', k.rok], ['Jazyk', k.jazyk], ['ISBN', k.isbn], ['Kde stojí', k.umisteni]].filter(r => r[1]);
+  const radky = [['Kde stojí', k.umisteni], ['Čtení', STAV[k.stav]], ['Naše hodnocení', k.hodnoceni && `${k.hodnoceni} z 10`], ['Žánr', (k.zanr || []).join(', ')], ['Věk', k.vek && `od ${k.vek} let`],
+    ['Počet stran', k.stran], ['Ilustrace', k.ilustrator], ['Vydavatel', k.vydavatel], ['Rok vydání', k.rok], ['Jazyk', k.jazyk], ['ISBN', k.isbn]].filter(r => r[1]);
   d.innerHTML = `<div class="bar"><button data-jdi="${esc(videt[i - 1]?.id)}" ${i > 0 ? '' : 'disabled'}>Předchozí</button><button data-jdi="${esc(videt[i + 1]?.id)}" ${i >= 0 && i < videt.length - 1 ? '' : 'disabled'}>Další</button>
-    ${window.sprava?.zapnuta ? `<button data-uprav="${esc(k.id)}">Upravit</button>` : ''}<button class="end" data-zavri>Zavřít</button></div>
+    ${window.sprava?.zapnuta ? `${k.prani ? `<button class="main" data-mame="${esc(k.id)}">Už ji máme</button>` : ''}<button data-uprav="${esc(k.id)}">Upravit</button>` : ''}<button class="end" data-zavri>Zavřít</button></div>
   <div class="det"><div>${obal(k)}</div><div>
-    <div><h2 id="d-nazev">${esc(k.nazev)}</h2>${k.autor ? `<p class="aut">${esc(k.autor)}</p>` : ''}${k.original && k.original !== k.nazev ? `<p class="sub">V originále ${esc(k.original)}</p>` : ''}${k.pujceno ? '<p class="sub"><span class="tag">Teď je půjčená</span></p>' : ''}</div>
+    <div><h2 id="d-nazev">${esc(k.nazev)}</h2>${k.autor ? `<p class="aut">${esc(k.autor)}</p>` : ''}${k.original && k.original !== k.nazev ? `<p class="sub">V originále ${esc(k.original)}</p>` : ''}${k.prani ? '<p class="sub"><span class="tag">Na seznamu přání</span></p>' : k.pujceno ? '<p class="sub"><span class="tag">Teď je půjčená</span></p>' : ''}</div>
     ${k.popis ? `<p class="pre">${esc(k.popis)}</p>` : ''}
     <dl>${radky.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
-    ${serie.length ? `<div><h3>${esc(k.serie)}</h3><ul class="serie">${serie.map(x => `<li>${x === k ? `<b>${x.dil ? +x.dil + '. ' : ''}${esc(x.nazev)}</b>` : `<a href="#${esc(x.id)}">${x.dil ? +x.dil + '. ' : ''}${esc(x.nazev)}</a>`}</li>`).join('')}</ul></div>` : ''}
+    ${serie.length ? `<div><h3>${esc(k.serie)}</h3><ul class="serie">${serie.map(x => `<li>${x === k ? `<b>${x.dil ? +x.dil + '. ' : ''}${esc(x.nazev)}</b>` : `<a href="#${esc(x.id)}">${x.dil ? +x.dil + '. ' : ''}${esc(x.nazev)}</a>`}${x.prani ? ' (přejeme si)' : ''}</li>`).join('')}</ul></div>` : ''}
     ${k.poznamka ? `<div><h3>Poznámka</h3><p class="pre">${esc(k.poznamka)}</p></div>` : ''}
     ${web(k.odkaz) ? `<p><a href="${esc(web(k.odkaz))}" target="_blank" rel="noopener">Víc o knížce</a></p>` : ''}
   </div></div>`;
   if (!d.open) d.showModal();
   d.scrollTop = 0;
 }
-const zHashe = () => detail(decodeURIComponent(location.hash.slice(1)));
+const zHashe = () => {
+  if (location.hash === '#prani') prepni('prani');   // odkaz přímo na seznam přání
+  detail(decodeURIComponent(location.hash.slice(1)));
+};
 const jdi = id => { location.hash = id; };
 
-document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { pohled = b.dataset.view; pref.set('pohled', pohled); kresli(); });
+document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { pref.set('pohled', b.dataset.view); if (location.hash) history.replaceState(null, '', location.pathname + location.search); prepni(b.dataset.view); });
 $('filtry').addEventListener('input', kresli);
 $('filtry').addEventListener('reset', () => setTimeout(kresli));
 $('filtry').addEventListener('submit', e => e.preventDefault());
-$('obsah').addEventListener('click', e => { const x = e.target.closest('[data-id]'); if (x) jdi(x.dataset.id); });
+$('obsah').addEventListener('click', e => { if (e.target.closest('a')) return; const x = e.target.closest('[data-id]'); if (x) jdi(x.dataset.id); });
 // Přednost mají knížky, které jsou doma a ještě nejsou přečtené.
 $('losuj').onclick = () => {
   const doma = videt.filter(k => !k.pujceno), nove = doma.filter(k => k.stav !== 'prectena'), z = [nove, doma, videt].find(x => x.length);
@@ -126,6 +145,7 @@ $('detail').addEventListener('click', e => {
   const b = e.target.closest('button');
   if (e.target === $('detail') || b?.hasAttribute('data-zavri')) $('detail').close();
   else if (b?.dataset.jdi) jdi(b.dataset.jdi);
+  else if (b?.dataset.mame) { const id = b.dataset.mame; $('detail').close(); window.sprava.mame(id); }
   else if (b?.dataset.uprav) { const id = b.dataset.uprav; $('detail').close(); window.sprava.formular(id); }
 });
 $('detail').addEventListener('close', () => { if (location.hash) history.replaceState(null, '', location.pathname + location.search); });

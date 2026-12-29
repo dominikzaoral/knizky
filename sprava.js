@@ -3,6 +3,8 @@
 // Klíč zadává správce ve svém prohlížeči, v kódu ani v repozitáři není.
 {
   const REPO = 'dominikzaoral/knizky', API = `https://api.github.com/repos/${REPO}/contents/`;
+  // Bez tohoto by GitHub k úpravě veřejně připsal skutečný e-mail z účtu.
+  const KDO = {name: 'dominikzaoral', email: '277665516+dominikzaoral@users.noreply.github.com'}, PODPIS = {author: KDO, committer: KDO};
   let klic = pref.get('klic') || '', docasny = '';
   const u = $('uprava');
   const s = window.sprava = {zapnuta: false, formular};
@@ -24,7 +26,7 @@
     for (let pokus = 0; ; pokus++) {
       const {sha, data} = await cti(), nova = zmena(data);
       try {
-        await api('knihy.json', {method: 'PUT', body: JSON.stringify({message: zprava, sha, branch: 'main', content: doB64(JSON.stringify(nova, null, 1) + '\n')})});
+        await api('knihy.json', {method: 'PUT', body: JSON.stringify({message: zprava, sha, branch: 'main', ...PODPIS, content: doB64(JSON.stringify(nova, null, 1) + '\n')})});
         return nastav(nova);
       } catch (e) { if (e.status !== 409 || pokus) throw e; }
     }
@@ -79,10 +81,11 @@
       <div class="grid">${pole('serie', 'Série', k)}${cislo('dil', 'Díl', k, 1, 999)}${pole('zanr', 'Žánr (oddělené čárkou)', k)}${cislo('vek', 'Věk od', k, 1, 99)}</div>
       <div class="grid">${pole('vydavatel', 'Vydavatel', k)}${cislo('rok', 'Rok vydání', k, 0, 2100)}${cislo('stran', 'Počet stran', k, 1, 9999)}${pole('jazyk', 'Jazyk', k)}${pole('ilustrator', 'Ilustrace', k)}</div>
       <div class="grid">${vyber('stav', 'Čtení', [['', 'Neuvedeno'], ...Object.entries(STAV)], k.stav || '')}${cislo('hodnoceni', 'Hodnocení 1–10', k, 1, 10)}
-      ${vyber('velikost', 'Výška knížky', [['mala', 'Malá'], ['stredni', 'Střední'], ['velka', 'Velká']], k.velikost || 'stredni')}${pole('umisteni', 'Kde stojí', k)}</div>
+      ${vyber('velikost', 'Výška knížky', [['mala', 'Malá'], ['stredni', 'Střední'], ['velka', 'Velká']], k.velikost || 'stredni')}${pole('umisteni', 'Kde stojí', k, 'text', 'list="u-mista" placeholder="Pracovna, vyšší police"')}<datalist id="u-mista">${[...new Set(knihy.map(x => x.umisteni).filter(Boolean))].sort(cs).map(x => `<option value="${esc(x)}">`).join('')}</datalist></div>
       <label>Popis<textarea id="u-popis" rows="4">${esc(k.popis)}</textarea></label>
       <label>Poznámka (uvidí ji každý)<textarea id="u-poznamka" rows="2">${esc(k.poznamka)}</textarea></label>
       <div class="grid">${pole('odkaz', 'Odkaz na stránku knížky', k, 'url', 'placeholder="https://" pattern="https://.*"')}<label>Fotka obálky<input id="u-soubor" type="file" accept="image/*"></label></div>
+      <label class="check"><input id="u-prani" type="checkbox" ${(nova ? pohled === 'prani' : k.prani) ? 'checked' : ''}> Je na seznamu přání, zatím ji nemáme</label>
       <label class="check"><input id="u-pujceno" type="checkbox" ${k.pujceno ? 'checked' : ''}> Knížka je teď půjčená</label>
       <p class="err" role="alert"></p>
       <div class="foot"><button class="main">Uložit</button><button type="button" data-zrus>Zrušit</button>${nova ? '' : '<button type="button" class="del" id="u-smaz">Smazat knížku</button>'}</div></form>`;
@@ -109,7 +112,8 @@
       for (const i of ['nazev', 'autor', 'original', 'serie', 'vydavatel', 'jazyk', 'ilustrator', 'stav', 'velikost', 'umisteni', 'popis', 'poznamka', 'odkaz']) z[i] = v(i);
       for (const i of ['dil', 'vek', 'rok', 'stran', 'hodnoceni']) z[i] = v(i) ? +v(i) : '';
       z.zanr = v('zanr').split(',').map(x => x.trim()).filter(Boolean);
-      z.pujceno = $('u-pujceno').checked;
+      z.prani = $('u-prani').checked;
+      z.pujceno = !z.prani && $('u-pujceno').checked;
       const soubor = $('u-soubor').files[0];
       if (soubor) z.foto = await nahrajFotku(soubor, slug(z.nazev));
       await uloz(data => {
@@ -117,16 +121,27 @@
         if (!nova && i < 0) throw new Error('Knížku mezitím někdo smazal.');
         let cil = nova ? {id: slug(z.nazev), pridano: dnes()} : {...data[i]};
         for (let n = 2; nova && data.some(x => x.id === cil.id); n++) cil.id = `${slug(z.nazev)}-${n}`;
+        if (cil.prani && !z.prani) cil.pridano = dnes();
         Object.assign(cil, z);
         for (const p in cil) if (cil[p] === '' || cil[p] === false || (Array.isArray(cil[p]) && !cil[p].length)) delete cil[p];
         return nova ? [...data, cil] : data.map((x, j) => j === i ? cil : x);
       }, `${nova ? 'Přidána' : 'Upravena'} knížka: ${z.nazev}`);
+      if (nova && z.prani !== (pohled === 'prani')) prepni(z.prani ? 'prani' : 'police');
     }); };
     if (!nova) $('u-smaz').onclick = e => {
       if (!e.target.dataset.jiste) { e.target.dataset.jiste = 1; e.target.textContent = 'Opravdu smazat?'; return; }
       proved(() => uloz(data => data.filter(x => x.id !== k.id), `Smazána knížka: ${k.nazev}`));
     };
   }
+
+  // Z přání do knihovny na jedno kliknutí.
+  s.mame = async id => {
+    const nazev = knihy.find(k => k.id === id)?.nazev; $('stav').textContent = 'Ukládám…';
+    try {
+      await uloz(data => data.map(k => { if (k.id !== id) return k; const {prani, ...x} = k; return {...x, pridano: dnes()}; }), `Do knihovny: ${nazev}`);
+      $('stav').textContent = `${nazev} je v knihovně. Ostatním se změna ukáže asi za minutu.`;
+    } catch (x) { $('stav').textContent = `Neuloženo. ${x.message}`; }
+  };
 
   // Zmenšení přes canvas zároveň odstraní údaje o místě a přístroji z fotky.
   async function nahrajFotku(soubor, jmeno) {
@@ -136,7 +151,7 @@
     c.width = Math.round(o.width * m); c.height = Math.round(o.height * m);
     c.getContext('2d').drawImage(o, 0, 0, c.width, c.height);
     const data = c.toDataURL('image/jpeg', .82), cesta = `fotky/${jmeno}-${Date.now().toString(36)}.jpg`;
-    await api(cesta, {method: 'PUT', body: JSON.stringify({message: `Fotka: ${jmeno}`, branch: 'main', content: data.split(',')[1]})});
+    await api(cesta, {method: 'PUT', body: JSON.stringify({message: `Fotka: ${jmeno}`, branch: 'main', ...PODPIS, content: data.split(',')[1]})});
     nahledy[cesta] = data;
     return cesta;
   }

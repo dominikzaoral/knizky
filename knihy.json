@@ -14,6 +14,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Rozsáhlý výbor příběhů o Sherlocku Holmesovi od jeho obdivovatelů a pokračovatelů. Otto Penzler je editor.",
   "isbn": "9788024259314",
   "pridano": "2026-12-29"
@@ -33,6 +34,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Komiksový příběh lidí, kteří po únoru 1948 odešli do exilu.",
   "isbn": "9788024262574",
   "pridano": "2026-12-29"
@@ -52,6 +54,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Trpaslík, který prahne po pomstě, zjistí, že je znovuzrozený bůh Tór.",
   "isbn": "9788025725733",
   "pridano": "2026-12-29"
@@ -70,6 +73,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Pletení z vrbového proutí krok za krokem, s výrobky podle ročních období.",
   "isbn": "9788026423737",
   "pridano": "2026-12-29"
@@ -89,6 +93,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Obrazová kniha o televizním Létajícím cirkusu a jeho tvůrcích.",
   "isbn": "9788025621578",
   "pridano": "2026-12-29"
@@ -107,6 +112,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Kutilské návody pro dům i zahradu s receptářem z Prima nápadů.",
   "isbn": "9788076176218",
   "pridano": "2026-12-29"
@@ -123,6 +129,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Základní příručka práce se dřevem.",
   "pridano": "2026-12-29"
  },
@@ -140,6 +147,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Vyprávění o dřevě, jeho druzích a kráse.",
   "isbn": "9788024751153",
   "pridano": "2026-12-29"
@@ -157,6 +165,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Velká obrazová kniha o dřevu a stromech.",
   "pridano": "2026-12-29"
  },
@@ -175,6 +184,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "isbn": "9788088656050",
   "pridano": "2026-12-29"
  },
@@ -193,6 +203,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Životopis Jiřího Šlitra, skladatele a druhé půlky dvojice ze Semaforu.",
   "isbn": "9788026451297",
   "pridano": "2026-12-29"
@@ -210,6 +221,7 @@
   "jazyk": "Čeština",
   "barva": 6,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Turistický průvodce Lonely Planet.",
   "pridano": "2026-12-29"
  },
@@ -228,6 +240,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Divadlo Semafor v letech 1959–1969 a písničky, které změnily českou popmusic.",
   "isbn": "9788027518135",
   "pridano": "2026-12-29"
@@ -245,6 +258,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Humoristický román o rodině, ve které se nikdo nenudí. Předloha známého televizního seriálu.",
   "pridano": "2026-12-29"
  },
@@ -261,6 +275,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Dora Idesová pátrá po osudu žítkovských léčitelek, ze kterých pocházela i její teta.",
   "pridano": "2026-12-29"
  },
@@ -279,6 +294,7 @@
   "jazyk": "Čeština",
   "barva": 10,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Přehled řeckých a dalších starověkých mýtů.",
   "pridano": "2026-12-29"
  },
@@ -298,6 +314,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Kluk, kterému se ve vesnici všichni vyhýbají, se chce stát nejlepším nindžou.",
   "pridano": "2026-12-29"
  },
@@ -317,6 +334,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Druhý díl příběhu o mladých nindžích z Konohy.",
   "pridano": "2026-12-29"
  },
@@ -336,6 +354,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Třetí díl příběhu o mladých nindžích z Konohy.",
   "pridano": "2026-12-29"
  },
@@ -355,6 +374,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Čtvrtý díl příběhu o mladých nindžích z Konohy.",
   "pridano": "2026-12-29"
  },
@@ -374,6 +394,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Pátý díl příběhu o mladých nindžích z Konohy.",
   "pridano": "2026-12-29"
  },
@@ -393,6 +414,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Šestý díl příběhu o mladých nindžích z Konohy.",
   "pridano": "2026-12-29"
  },
@@ -412,6 +434,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Sedmý díl příběhu o mladých nindžích z Konohy.",
   "pridano": "2026-12-29"
  },
@@ -429,6 +452,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Temná fantasy ze světa Warhammeru, tentokrát hlavně o trpaslících.",
   "isbn": "8073320789",
   "pridano": "2026-12-29"
@@ -450,6 +474,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Farmář Uldyssian je neprávem obviněn z vražd a objeví v sobě síly, o kterých neměl tušení.",
   "isbn": "9788073981402",
   "pridano": "2026-12-29"
@@ -471,6 +496,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Uldyssian bojuje proti Trojjednotě a netuší, kdo ho k úspěchu tajně postrkuje.",
   "isbn": "9788073981655",
   "pridano": "2026-12-29"
@@ -492,6 +518,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Závěr trilogie ze světa hry Diablo.",
   "isbn": "9788073981891",
   "pridano": "2026-12-29"
@@ -512,6 +539,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -531,6 +559,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -550,6 +579,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -569,6 +599,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -588,6 +619,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -607,6 +639,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -626,6 +659,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -645,6 +679,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -664,6 +699,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -683,6 +719,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 1. zleva: One-Punch Man a malé fantasy",
   "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
   "pridano": "2026-12-29"
  },
@@ -704,6 +741,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Mrtví američtí prezidenti vstali z hrobů a uklidit po nich musí ukecaný žoldák Deadpool.",
   "isbn": "9788074494222",
   "pridano": "2026-12-29"
@@ -726,6 +764,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Druhá kniha příběhů ukecaného žoldáka.",
   "isbn": "9788074494239",
   "pridano": "2026-12-29"
@@ -748,6 +787,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Třetí kniha příběhů ukecaného žoldáka.",
   "isbn": "9788074494543",
   "pridano": "2026-12-29"
@@ -770,6 +810,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Čtvrtá kniha příběhů ukecaného žoldáka.",
   "isbn": "9788074494710",
   "pridano": "2026-12-29"
@@ -792,6 +833,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Pátá kniha příběhů ukecaného žoldáka. Tentokrát se svatbou.",
   "isbn": "9788074495281",
   "pridano": "2026-12-29"
@@ -813,6 +855,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Nejvyšší čaroděj Země zjišťuje, že kouzlení má svou cenu.",
   "isbn": "9788074495458",
   "pridano": "2026-12-29"
@@ -834,6 +877,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Pokračování, ve kterém jde o samotnou existenci magie.",
   "isbn": "9788074495786",
   "pridano": "2026-12-29"
@@ -855,6 +899,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Matthew Inman alias The Oatmeal vtipně kreslí, proč běhá dlouhé tratě.",
   "isbn": "9788026505839",
   "pridano": "2026-12-29"
@@ -875,6 +920,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Vládce snů uniká po desítkách let ze zajetí a hledá ztracené symboly své moci.",
   "pridano": "2026-12-29"
  },
@@ -894,6 +940,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Lucifer zavře peklo a klíč od něj předá Vládci snů.",
   "pridano": "2026-12-29"
  },
@@ -913,6 +960,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Sen a jeho sestra Delirium se vydávají hledat ztraceného bratra.",
   "pridano": "2026-12-29"
  },
@@ -934,6 +982,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Minulost dohání Vládce snů v podobě bohyní pomsty.",
   "isbn": "9788074490651",
   "pridano": "2026-12-29"
@@ -956,6 +1005,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Příběh lišky a mladého mnicha ze starého Japonska v kresbě P. Craiga Russella.",
   "isbn": "9788074493188",
   "pridano": "2026-12-29"
@@ -973,6 +1023,7 @@
   "jazyk": "Angličtina",
   "barva": 1,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Pes baskervillský jako komiks v angličtině.",
   "pridano": "2026-12-29"
  },
@@ -994,6 +1045,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Pohádkové postavy, které žijí v našem světě, se pouštějí do rozhodující války.",
   "isbn": "9788074494437",
   "pridano": "2026-12-29"
@@ -1015,6 +1067,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Komiks ze světa hry World of Warcraft. Kreslí Ludo Lullabi a Sandra Hope.",
   "isbn": "9788074491740",
   "pridano": "2026-12-29"
@@ -1036,6 +1089,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Komiks ze světa hry World of Warcraft. Kreslí Jon Buran a Mike Bowden.",
   "isbn": "9788074492129",
   "pridano": "2026-12-29"
@@ -1057,6 +1111,7 @@
   "jazyk": "Čeština",
   "barva": 10,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Komiks ze světa hry World of Warcraft. Spolu s Walterem Simonsonem píše Louise Simonson, kreslí Mike Bowden.",
   "pridano": "2026-12-29"
  },
@@ -1077,6 +1132,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Komiks ze světa hry World of Warcraft.",
   "isbn": "9788074493294",
   "pridano": "2026-12-29"
@@ -1098,6 +1154,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 2. zleva: Superhrdinové a Warcraft",
   "popis": "Mutanti se znovu střetnou s Magnetem, vládcem magnetických polí.",
   "pridano": "2026-12-29"
  },
@@ -1117,6 +1174,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Díl české vesmírné série, kterou střídavě píšou Kristýna Sněgoňová a František Kotleta.",
   "isbn": "9788027800766",
   "pridano": "2026-12-29"
@@ -1137,6 +1195,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Díl české vesmírné série, kterou střídavě píšou Kristýna Sněgoňová a František Kotleta.",
   "isbn": "9788027801015",
   "pridano": "2026-12-29"
@@ -1157,6 +1216,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Na Zeměplochu se řítí rudá hvězda a zachránit ji může jen neschopný mág Mrakoplaš.",
   "pridano": "2026-12-29"
  },
@@ -1176,6 +1236,7 @@
   "jazyk": "Čeština",
   "barva": 6,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Smrť dostal výpověď a jde se živit prací na statku.",
   "pridano": "2026-12-29"
  },
@@ -1191,6 +1252,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Pravidla fantasy hry na hrdiny.",
   "pridano": "2026-12-29"
  },
@@ -1210,6 +1272,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 7. zleva: Pro děti",
   "popis": "Příběhy o rodičích, se kterými je to horší než s dětmi. Ilustroval Tony Ross.",
   "isbn": "9788025738801",
   "pridano": "2026-12-29"
@@ -1231,6 +1294,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Doktor Ido najde na smetišti hlavu kyborga a dá jí nové tělo i jméno Alita.",
   "isbn": "9788074494956",
   "pridano": "2026-12-29"
@@ -1250,6 +1314,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Rozsáhlý komiks o Jacku Rozparovači a viktoriánském Londýně.",
   "pridano": "2026-12-29"
  },
@@ -1267,6 +1332,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Šest štědrovečerních hororů od britských klasiků.",
   "isbn": "9788075303172",
   "pridano": "2026-12-29"
@@ -1286,6 +1352,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Mistr japonského hororu líčí svůj složitý, ale láskyplný vztah ke kočkám.",
   "isbn": "9788076794153",
   "pridano": "2026-12-29"
@@ -1305,6 +1372,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Suzu najde v babiččině obchodě s kimony liščí masku, která ji přenese do jiného světa.",
   "isbn": "9788088378433",
   "pridano": "2026-12-29"
@@ -1324,6 +1392,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Westernový komiks, ve kterém sám rozhoduješ, kam se příběh vydá.",
   "isbn": "9788027064007",
   "pridano": "2026-12-29"
@@ -1341,6 +1410,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Pohodlný hobit Bilbo se nechá vylákat na výpravu s trpaslíky za dračím pokladem.",
   "pridano": "2026-12-29"
  },
@@ -1360,6 +1430,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 5. zleva: Sci-fi",
   "popis": "Po jaderné válce přežívají lidé v moskevském metru a mladý Arťom ho musí projít celé.",
   "pridano": "2026-12-29"
  },
@@ -1377,6 +1448,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 7. zleva: Pro děti",
   "popis": "Pes a krysa najdou ve městě placatého králíka a přemýšlejí, co s ním.",
   "isbn": "9788025615621",
   "pridano": "2026-12-29"
@@ -1397,6 +1469,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Myši chrání svůj svět před dravci. Tři členové Hlídky přijdou na stopu zradě.",
   "pridano": "2026-12-29"
  },
@@ -1418,6 +1491,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Myším dochází jídlo i léky a Hlídka vyráží pro zásoby do zasněžené krajiny.",
   "pridano": "2026-12-29"
  },
@@ -1437,6 +1511,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 7. zleva: Pro děti",
   "popis": "Obrázková detektivka pro děti s hádankami a slavným detektivem.",
   "isbn": "9788026420897",
   "pridano": "2026-12-29"
@@ -1458,6 +1533,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Komiksy podle skutečných strachů, které autorovi poslali čtenáři.",
   "isbn": "9788025716601",
   "pridano": "2026-12-29"
@@ -1476,6 +1552,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "isbn": "9788025733929",
   "pridano": "2026-12-29"
  },
@@ -1495,6 +1572,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "…když nemůžeš, tak přidej! Životní příběh Emila Zátopka jako komiks.",
   "isbn": "9788074327179",
   "pridano": "2026-12-29"
@@ -1514,6 +1592,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Komiks o bratrech Mašínech a jejich cestě na Západ podle stejnojmenného románu.",
   "isbn": "9788025726839",
   "pridano": "2026-12-29"
@@ -1531,6 +1610,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "mala",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Pan Blahoš si koupí žluté auto a hned první vyjížďka se zvrtne. Kreslil sám Tolkien.",
   "pridano": "2026-12-29",
   "rok": 2015,
@@ -1552,6 +1632,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Průvodce bitvami Středozemě.",
   "isbn": "9788075851727",
   "pridano": "2026-12-29"
@@ -1571,6 +1652,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Průvodce hrdiny Tolkienova světa.",
   "isbn": "9788075851710",
   "pridano": "2026-12-29"
@@ -1590,6 +1672,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Průvodce místy a dějinami Tolkienova světa.",
   "isbn": "9788027700301",
   "pridano": "2026-12-29"
@@ -1609,6 +1692,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Průvodce zlem a tyranií v Tolkienově světě.",
   "isbn": "9788027700295",
   "pridano": "2026-12-29"
@@ -1628,6 +1712,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Průvodce světem hobitů.",
   "isbn": "9788027711598",
   "pridano": "2026-12-29"
@@ -1647,6 +1732,7 @@
   "jazyk": "Čeština",
   "barva": 10,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Mýty a legendy, které Tolkiena inspirovaly k Pánu prstenů.",
   "isbn": "9788027711604",
   "pridano": "2026-12-29"
@@ -1668,6 +1754,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 7. zleva: Naruto a kapesní knížky",
   "popis": "Komiksové historky z mateřství.",
   "isbn": "9788024946801",
   "pridano": "2026-12-29"
@@ -1687,6 +1774,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Kreslené obrazy z mateřského života s nadhledem a ironií.",
   "isbn": "9788076372160",
   "pridano": "2026-12-29"
@@ -1704,6 +1792,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Marvelovští hrdinové se objevují o čtyři století dřív, v alžbětinské Anglii.",
   "pridano": "2026-12-29"
  },
@@ -1721,6 +1810,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 7. zleva: Pro děti",
   "isbn": "9788090646704",
   "pridano": "2026-12-29"
  },
@@ -1742,6 +1832,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Krátké komiksy o každodenních trapasech dospívání a dospělosti.",
   "isbn": "9788075444226",
   "pridano": "2026-12-29"
@@ -1764,6 +1855,7 @@
   "jazyk": "Čeština",
   "barva": 6,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Další krátké komiksy, tentokrát i s kočkami.",
   "isbn": "9788075445902",
   "pridano": "2026-12-29"
@@ -1786,6 +1878,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Manga podle prvního dílu televizního seriálu Sherlock.",
   "isbn": "9788074496493",
   "pridano": "2026-12-29"
@@ -1806,6 +1899,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Autorův otec vypráví, jak přežil holokaust. Židé jsou tu myši, nacisté kočky. Souborné vydání.",
   "isbn": "9788072154418",
   "pridano": "2026-12-29"
@@ -1826,6 +1920,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Komiksová výprava do kvantové fyziky a za jejími objeviteli.",
   "isbn": "9788025724170",
   "pridano": "2026-12-29"
@@ -1844,6 +1939,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Jak zachránit život a stát se superhrdinou. Kniha o první pomoci.",
   "isbn": "9788075551030",
   "pridano": "2026-12-29"
@@ -1862,6 +1958,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Balabán, Mašín a Morávek, nejslavnější trojice odboje proti nacistům.",
   "isbn": "9788025723210",
   "pridano": "2026-12-29"
@@ -1881,6 +1978,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Stín vyjde z vězení a dostane se do války starých bohů s novými. Vydání k X. výročí.",
   "pridano": "2026-12-29"
  },
@@ -1897,6 +1995,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Chlapce Nika vychovávají duchové na starém hřbitově.",
   "pridano": "2026-12-29"
  },
@@ -1916,6 +2015,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Tatínek jde jen pro mléko a vrátí se s neuvěřitelnou historkou. Ilustroval Chris Riddell.",
   "isbn": "9788000040424",
   "pridano": "2026-12-29"
@@ -1934,6 +2034,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Komiks podle Gaimanova románu o skrytém Londýně pod Londýnem.",
   "pridano": "2026-12-29"
  },
@@ -1953,6 +2054,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Muž se vrací do míst dětství a vzpomíná na hrůzu i kouzla od sousedního rybníka.",
   "isbn": "9788073322069",
   "pridano": "2026-12-29"
@@ -1973,6 +2075,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Chlapec Odd pomáhá severským bohům získat zpět Ásgard. Ilustroval Chris Riddell.",
   "isbn": "9788000050591",
   "pridano": "2026-12-29"
@@ -1992,6 +2095,7 @@
   "jazyk": "Čeština",
   "barva": 10,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Sbírka krátkých textů od pohádek po strašidelné příběhy.",
   "pridano": "2026-12-29"
  },
@@ -2010,6 +2114,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Výbor esejů, předmluv a projevů o knihách, psaní a lidech.",
   "isbn": "9788025728970",
   "pridano": "2026-12-29"
@@ -2032,6 +2137,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "První polovina komiksové verze Knihy hřbitova.",
   "isbn": "9788088152156",
   "pridano": "2026-12-29"
@@ -2054,6 +2160,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Druhá polovina komiksové verze Knihy hřbitova.",
   "isbn": "9788088152217",
   "pridano": "2026-12-29"
@@ -2071,6 +2178,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Příběhy Ódina, Tóra a Lokiho převyprávěné od vzniku světa po Ragnarök.",
   "pridano": "2026-12-29"
  },
@@ -2090,6 +2198,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 3. zleva: Sandman a Neil Gaiman",
   "popis": "Komiksové verze Gaimanových povídek od tří kreslířů.",
   "isbn": "9788074493591",
   "pridano": "2026-12-29"
@@ -2109,6 +2218,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Sto logických a matematických hádanek.",
   "isbn": "9788026213802",
   "pridano": "2026-12-29"
@@ -2126,6 +2236,7 @@
   "jazyk": "Angličtina",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Sbírka povídek v angličtině.",
   "pridano": "2026-12-29"
  },
@@ -2145,6 +2256,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Co se dá od počítačových algoritmů naučit pro každodenní rozhodování.",
   "isbn": "9788075550378",
   "pridano": "2026-12-29"
@@ -2164,6 +2276,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Počátek a osud vesmíru v přednáškách slavného fyzika.",
   "isbn": "8072035754",
   "pridano": "2026-12-29"
@@ -2186,6 +2299,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 5. zleva: Sci-fi",
   "popis": "Londýnský policista vyslechne ducha a stane se učněm posledního čaroděje v zemi.",
   "isbn": "9788025715499",
   "pridano": "2026-12-29"
@@ -2205,6 +2319,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 5. zleva: Sci-fi",
   "popis": "Fyzik se po únosu probudí v životě, který nežil, a hledá cestu zpět ke své rodině.",
   "isbn": "9788024257556",
   "pridano": "2026-12-29"
@@ -2224,6 +2339,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 5. zleva: Sci-fi",
   "popis": "Umělá inteligence Archos obrátí stroje proti lidem a ti se začnou bránit.",
   "isbn": "9788024238012",
   "pridano": "2026-12-29"
@@ -2242,6 +2358,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 6. zleva: Humor a rodina",
   "popis": "Zápisky otce, kterému se narodil syn a s ním spousta katastrof.",
   "pridano": "2026-12-29"
  },
@@ -2260,6 +2377,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 6. zleva: Humor a rodina",
   "popis": "Pánbůh mi to oplatil na dětech. Pokračování otcovských historek.",
   "pridano": "2026-12-29"
  },
@@ -2278,6 +2396,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 6. zleva: Ostatní komiksy",
   "popis": "Kreslené příběhy plné černého humoru a viktoriánské ponurosti.",
   "isbn": "9788073637071",
   "pridano": "2026-12-29"
@@ -2295,6 +2414,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 7. zleva: Pro děti",
   "pridano": "2026-12-29"
  },
  {
@@ -2312,6 +2432,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 7. zleva: Pro děti",
   "popis": "Jack se na Štědrý večer vydává do země ztracených věcí pro svého plyšáka.",
   "pridano": "2026-12-29"
  },
@@ -2326,6 +2447,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Co jste vždycky chtěli vědět o psychologii, a báli jste se zeptat.",
   "pridano": "2026-12-29"
  },
@@ -2344,6 +2466,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Percy zjistí, že je synem řeckého boha, a musí najít Diův ukradený blesk.",
   "pridano": "2026-12-29"
  },
@@ -2363,6 +2486,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "V pražské čtvrti Prašina nefunguje elektřina a Jirka tam hledá dědečkovo tajemství.",
   "pridano": "2026-12-29"
  },
@@ -2380,6 +2504,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Dobrosrdečný kníže Myškin se vrací do Petrohradu, kde mu jeho čistota nepomáhá.",
   "pridano": "2026-12-29"
  },
@@ -2397,6 +2522,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Nápady na dárky z přírodních materiálů po celý rok.",
   "isbn": "9788024750118",
   "pridano": "2026-12-29"
@@ -2417,6 +2543,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Mladý inženýr má v předrevoluční Paříži zrušit přeplněný hřbitov Neviňátek.",
   "isbn": "9788072948185",
   "pridano": "2026-12-29"
@@ -2434,6 +2561,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "mala",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Kapesní přehled matematiky.",
   "pridano": "2026-12-29"
  },
@@ -2450,6 +2578,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Historická detektivka s královským soudcem Melicharem.",
   "pridano": "2026-12-29"
  },
@@ -2469,6 +2598,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Příběh lodi, která zmizela s Franklinovou výpravou v Arktidě. Napsal ho člen Monty Pythonu.",
   "pridano": "2026-12-29"
  },
@@ -2484,6 +2614,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "mala",
+  "umisteni": "Pracovna, vyšší police, 6. zleva: Humor a rodina",
   "popis": "Deník, který se má poškrábat, potrhat a polít.",
   "pridano": "2026-12-29"
  },
@@ -2502,6 +2633,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Portrétista najde na půdě skrytý obraz a začnou se dít podivné věci.",
   "isbn": "9788020718617",
   "pridano": "2026-12-29"
@@ -2520,6 +2652,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Murakami o tom, jak a proč píše.",
   "isbn": "9788020717610",
   "pridano": "2026-12-29"
@@ -2542,6 +2675,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Vážné vědecké odpovědi na absurdní hypotetické otázky.",
   "isbn": "9788072525393",
   "pridano": "2026-12-29"
@@ -2564,6 +2698,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Další vážné vědecké odpovědi na absurdní hypotetické otázky.",
   "isbn": "9788072527915",
   "pridano": "2026-12-29"
@@ -2583,6 +2718,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Spisovatel Juan Diego cestuje na Filipíny a vrací se k dětství na mexickém smetišti.",
   "isbn": "9788020717009",
   "pridano": "2026-12-29"
@@ -2598,6 +2734,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Literatura faktu o atentátu na zastupujícího říšského protektora.",
   "pridano": "2026-12-29"
  },
@@ -2616,6 +2753,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Žena uvízne v poušti a poprvé se podívá na vlastní život. Vyšlo pod pseudonymem Mary Westmacott.",
   "isbn": "9788024940038",
   "pridano": "2026-12-29"
@@ -2635,6 +2773,7 @@
   "jazyk": "Čeština",
   "barva": 7,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Detektiv vyšetřuje vraždu v židovském městě na Aljašce, které v naší historii nevzniklo.",
   "pridano": "2026-12-29"
  },
@@ -2653,6 +2792,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Dobrodružný román, který napsal a ilustroval židovský chlapec zavražděný v šestnácti letech v Osvětimi.",
   "isbn": "9788086911144",
   "pridano": "2026-12-29"
@@ -2669,6 +2809,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Autor a jeho žena potkávají sami sebe v životech, které mohli prožít.",
   "pridano": "2026-12-29",
   "vydavatel": "Synergie"
@@ -2688,6 +2829,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Tajný spis o městečku ze slavného seriálu od jeho spolutvůrce.",
   "isbn": "9788075651518",
   "pridano": "2026-12-29"
@@ -2706,6 +2848,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 6. zleva: Humor a rodina",
   "popis": "Vzpomínky na dětství v devadesátých letech.",
   "isbn": "9788026713555",
   "pridano": "2026-12-29"
@@ -2726,6 +2869,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "mala",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Výbor humoresek, fejetonů a satirických črt.",
   "pridano": "2026-12-29"
  },
@@ -2741,6 +2885,7 @@
   "jazyk": "Čeština",
   "barva": 10,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Prezident Masaryk vypráví Karlu Čapkovi o svém životě a myšlení.",
   "pridano": "2026-12-29"
  },
@@ -2760,6 +2905,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Dva soupeřící čarodějové vracejí magii do Anglie za napoleonských válek.",
   "pridano": "2026-12-29"
  },
@@ -2776,6 +2922,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Příběhy největšího amerického detektiva ze starých sešitových románů.",
   "pridano": "2026-12-29"
  },
@@ -2794,6 +2941,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Sirotek Beth objeví šachy a stane se hvězdou, i když bojuje se závislostí.",
   "isbn": "9788025736005",
   "pridano": "2026-12-29"
@@ -2812,6 +2960,7 @@
   "jazyk": "Čeština",
   "barva": 6,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Dobrodružství z doby bronzové.",
   "pridano": "2026-12-29"
  },
@@ -2829,6 +2978,7 @@
   "jazyk": "Čeština",
   "barva": 3,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Vzpomínky bratří Suchých na Jiřího Voskovce.",
   "isbn": "9788024932637",
   "pridano": "2026-12-29"
@@ -2849,6 +2999,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Dopisy, které si V + W psali přes oceán.",
   "isbn": "8073040751",
   "pridano": "2026-12-29"
@@ -2867,6 +3018,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Legendární divadlo z odvrácené strany. Spolu se Svěrákem vzpomínají i jeho kolegové.",
   "pridano": "2026-12-29"
  },
@@ -2883,6 +3035,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 7. zleva: Pro děti",
   "popis": "Čtyři děti, které jinam nezapadají, najdou jedno druhé.",
   "pridano": "2026-12-29"
  },
@@ -2901,6 +3054,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 6. zleva: Humor a rodina",
   "popis": "Deník rozčílené matky, která jde do nové práce.",
   "isbn": "9788026714538",
   "pridano": "2026-12-29"
@@ -2919,6 +3073,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 4. zleva: Věda a svět kolem nás",
   "popis": "Jak kočky myslí a co všechno dokážou.",
   "isbn": "9788075498632",
   "pridano": "2026-12-29"
@@ -2940,6 +3095,7 @@
   "jazyk": "Čeština",
   "barva": 10,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 4. zleva: Tolkien a fantasy",
   "popis": "Jacob najde na velšském ostrově děti se zvláštními schopnostmi. Doplněno starými fotografiemi.",
   "isbn": "9788074620195",
   "pridano": "2026-12-29"
@@ -2958,6 +3114,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "popis": "Nejasný svět T. H. Eseje o islámu, svobodě a náboženství.",
   "isbn": "9788075113597",
   "pridano": "2026-12-29"
@@ -2977,6 +3134,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 3. zleva: Osobnosti, historie, cesty",
   "popis": "Životopis prezidenta Masaryka z méně známých stránek.",
   "isbn": "9788074329197",
   "pridano": "2026-12-29"
@@ -2997,6 +3155,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 5. zleva: Sci-fi",
   "popis": "Mentálně postižený Charlie se po operaci stane géniem a píše si o tom deník.",
   "isbn": "9788025719053",
   "pridano": "2026-12-29"
@@ -3007,6 +3166,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "mala",
+  "umisteni": "Pracovna, vyšší police, 6. zleva: Humor a rodina",
   "pridano": "2026-12-29"
  },
  {
@@ -3025,6 +3185,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "První dobrodružství Asterixe a Obelixe z vesnice, která odolává Římanům.",
   "pridano": "2026-12-29"
  },
@@ -3044,6 +3205,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Bard Trubadix je unesen do Říma a Asterix s Obelixem ho jdou zachránit do arény.",
   "pridano": "2026-12-29"
  },
@@ -3063,6 +3225,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Asterix s Obelixem vezou sud kouzelného nápoje na pomoc britské vesnici.",
   "pridano": "2026-12-29"
  },
@@ -3082,6 +3245,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Asterix s Obelixem vracejí domů uneseného syna hispánského náčelníka.",
   "pridano": "2026-12-29"
  },
@@ -3100,6 +3264,7 @@
   "jazyk": "Čeština",
   "barva": 4,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Nultá kniha stripů o tom, jak to s líným kocourem začalo.",
   "pridano": "2026-12-29"
  },
@@ -3119,6 +3284,7 @@
   "jazyk": "Čeština",
   "barva": 2,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Čtvrtá kniha sebraných stripů o líném kocourovi.",
   "pridano": "2026-12-29"
  },
@@ -3139,6 +3305,7 @@
   "jazyk": "Čeština",
   "barva": 1,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Pátá kniha sebraných stripů o líném kocourovi.",
   "isbn": "9788090242296",
   "pridano": "2026-12-29"
@@ -3160,6 +3327,7 @@
   "jazyk": "Čeština",
   "barva": 6,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Patnáctá kniha sebraných stripů o líném kocourovi.",
   "isbn": "9788086321448",
   "pridano": "2026-12-29"
@@ -3181,6 +3349,7 @@
   "jazyk": "Čeština",
   "barva": 9,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 1. zleva: Velké knihy a komiksy",
   "popis": "Šestnáctá kniha sebraných stripů o líném kocourovi.",
   "poznamka": "Máme dva výtisky.",
   "isbn": "9788086321547",
@@ -3213,6 +3382,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "velka",
+  "umisteni": "Pracovna, vyšší police, 2. zleva: Řemesla a tvoření",
   "popis": "Cvičebnice ozdobného psaní.",
   "pridano": "2026-12-29"
  },
@@ -3230,6 +3400,7 @@
   "jazyk": "Čeština",
   "barva": 8,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 5. zleva: Romány a povídky",
   "isbn": "9788072603657",
   "pridano": "2026-12-29"
  },
@@ -3240,6 +3411,7 @@
   "jazyk": "Čeština",
   "barva": 5,
   "velikost": "stredni",
+  "umisteni": "Pracovna, vyšší police, 6. zleva: Humor a rodina",
   "pridano": "2026-12-29"
  },
  {
@@ -3256,6 +3428,7 @@
   "vydavatel": "Albatros",
   "jazyk": "Čeština",
   "velikost": "stredni",
+  "umisteni": "Pracovna, nižší police, 5. zleva: Sci-fi",
   "popis": "Posádka rakety letí rozbít kometu, která ohrožuje Zemi, a pak měsíce hledá cestu domů.",
   "pridano": "2026-12-29"
  }

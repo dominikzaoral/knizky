@@ -323,5 +323,33 @@
   "popis": "Mravenec s puntíkovaným šátkem, práce všeho druhu.",
   "jazyk": "Čeština",
   "pridano": "2026-12-19"
+ },
+ {
+  "id": "silmarillion",
+  "nazev": "Silmarillion",
+  "autor": "J. R. R. Tolkien",
+  "original": "The Silmarillion",
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 14,
+  "jazyk": "Čeština",
+  "poznamka": "Nejraději vydání s ilustracemi.",
+  "prani": true,
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nadace",
+  "nazev": "Nadace",
+  "autor": "Isaac Asimov",
+  "original": "Foundation",
+  "zanr": [
+   "Sci-fi"
+  ],
+  "vek": 14,
+  "popis": "Vědec předpoví pád galaktické říše a založí kolonii, která má zachránit vědění lidstva.",
+  "jazyk": "Čeština",
+  "prani": true,
+  "pridano": "2026-12-29"
  }
 ]
