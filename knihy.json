@@ -3008,5 +3008,238 @@
   "barva": 4,
   "velikost": "mala",
   "pridano": "2026-12-29"
+ },
+ {
+  "id": "asterix-z-galie",
+  "nazev": "Asterix z Galie",
+  "autor": "René Goscinny, Albert Uderzo",
+  "serie": "Asterix",
+  "dil": 1,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 48,
+  "vydavatel": "Egmont",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "První dobrodružství Asterixe a Obelixe z vesnice, která odolává Římanům.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "asterix-gladiatorem",
+  "nazev": "Asterix gladiátorem",
+  "autor": "René Goscinny, Albert Uderzo",
+  "serie": "Asterix",
+  "dil": 3,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 48,
+  "vydavatel": "Egmont",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Bard Trubadix je unesen do Říma a Asterix s Obelixem ho jdou zachránit do arény.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "asterix-v-britanii",
+  "nazev": "Asterix v Británii",
+  "autor": "René Goscinny, Albert Uderzo",
+  "serie": "Asterix",
+  "dil": 11,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 48,
+  "vydavatel": "Egmont",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "Asterix s Obelixem vezou sud kouzelného nápoje na pomoc britské vesnici.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "asterix-v-hispanii",
+  "nazev": "Asterix v Hispánii",
+  "autor": "René Goscinny, Albert Uderzo",
+  "serie": "Asterix",
+  "dil": 18,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 48,
+  "vydavatel": "Egmont",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Asterix s Obelixem vracejí domů uneseného syna hispánského náčelníka.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "garfield-ve-velkem",
+  "nazev": "Garfield ve velkém",
+  "autor": "Jim Davis",
+  "serie": "Garfield",
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 64,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "Nultá kniha stripů o tom, jak to s líným kocourem začalo.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "garfield-slizne-smetanu",
+  "nazev": "Garfield slízne smetanu",
+  "autor": "Jim Davis",
+  "serie": "Garfield",
+  "dil": 4,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 64,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "velka",
+  "popis": "Čtvrtá kniha sebraných stripů o líném kocourovi.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "garfield-se-uzira",
+  "nazev": "Garfield se užírá",
+  "autor": "Jim Davis",
+  "serie": "Garfield",
+  "dil": 5,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 64,
+  "rok": 1999,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "popis": "Pátá kniha sebraných stripů o líném kocourovi.",
+  "isbn": "9788090242296",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "garfield-zaokrouhluje",
+  "nazev": "Garfield zaokrouhluje",
+  "autor": "Jim Davis",
+  "serie": "Garfield",
+  "dil": 15,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 62,
+  "rok": 2003,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "velka",
+  "popis": "Patnáctá kniha sebraných stripů o líném kocourovi.",
+  "isbn": "9788086321448",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "garfield-skvari-sadlo",
+  "nazev": "Garfield škvaří sádlo",
+  "autor": "Jim Davis",
+  "serie": "Garfield",
+  "dil": 16,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 64,
+  "rok": 2004,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "velka",
+  "popis": "Šestnáctá kniha sebraných stripů o líném kocourovi.",
+  "poznamka": "Máme dva výtisky.",
+  "isbn": "9788086321547",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "spojovacky-dot-to-dot",
+  "nazev": "Spojovačky Dot to Dot",
+  "autor": "Gareth Moore",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 8,
+  "stran": 64,
+  "rok": 2016,
+  "vydavatel": "Grada",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Velké obrázky ke spojování bodů a vybarvení, dohromady přes 30 000 bodů.",
+  "isbn": "9788027101108",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "krasopisanka-pro-zacatecniky",
+  "nazev": "Krasopísanka pro začátečníky",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Cvičebnice ozdobného psaní.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "povidky-na-telo",
+  "nazev": "Povídky na tělo",
+  "autor": "Martina Formanová",
+  "zanr": [
+   "Povídky"
+  ],
+  "vek": 15,
+  "stran": 182,
+  "rok": 2017,
+  "vydavatel": "Prostor",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "isbn": "9788072603657",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vzpominky",
+  "nazev": "Vzpomínky",
+  "autor": "Ludmila Zaoralová, Jiří Zaoral",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "pridano": "2026-12-29"
  }
 ]
