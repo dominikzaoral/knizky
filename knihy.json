@@ -1,1 +1,3013 @@
-[]
+[
+ {
+  "id": "velka-kniha-pribehu-sherlocka-holmese",
+  "nazev": "Velká kniha příběhů Sherlocka Holmese",
+  "autor": "Otto Penzler",
+  "zanr": [
+   "Detektivka",
+   "Povídky"
+  ],
+  "vek": 15,
+  "stran": 895,
+  "rok": 2017,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Rozsáhlý výbor příběhů o Sherlocku Holmesovi od jeho obdivovatelů a pokračovatelů. Otto Penzler je editor.",
+  "isbn": "9788024259314",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "do-svestek-jsme-doma",
+  "nazev": "Do švestek jsme doma",
+  "autor": "Martin Nekola, Jakub Dušek",
+  "zanr": [
+   "Komiks",
+   "Historie"
+  ],
+  "vek": 12,
+  "stran": 64,
+  "rok": 2018,
+  "vydavatel": "Universum",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "velka",
+  "popis": "Komiksový příběh lidí, kteří po únoru 1948 odešli do exilu.",
+  "isbn": "9788024262574",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "mjollni",
+  "nazev": "Mjöllni",
+  "autor": "Olivier Peru, Pierre-Denis Goux, Elodie Jacquemoire",
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 168,
+  "rok": 2019,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Trpaslík, který prahne po pomstě, zjistí, že je znovuzrozený bůh Tór.",
+  "isbn": "9788025725733",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kosikaruv-rok-aneb-jak-se-krouti-prouti",
+  "nazev": "Košíkářův rok aneb jak se kroutí proutí",
+  "autor": "Barbora Hrdinová, Blanka Svobodová",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 12,
+  "stran": 133,
+  "rok": 2019,
+  "vydavatel": "CPress",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Pletení z vrbového proutí krok za krokem, s výrobky podle ročních období.",
+  "isbn": "9788026423737",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "monty-python-s-flying-circus-skryte-poklady",
+  "nazev": "Monty Python's Flying Circus: Skryté poklady",
+  "autor": "Adrian Besley",
+  "zanr": [
+   "Humor",
+   "Film a divadlo"
+  ],
+  "vek": 15,
+  "stran": 96,
+  "rok": 2017,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Obrazová kniha o televizním Létajícím cirkusu a jeho tvůrcích.",
+  "isbn": "9788025621578",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kutilem-doma-i-na-zahrade",
+  "nazev": "Kutilem doma i na zahradě",
+  "autor": "Pavel Zeman",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 12,
+  "stran": 187,
+  "rok": 2019,
+  "vydavatel": "Esence",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Kutilské návody pro dům i zahradu s receptářem z Prima nápadů.",
+  "isbn": "9788076176218",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pracujeme-se-drevem",
+  "nazev": "Pracujeme se dřevem",
+  "autor": "Martin Patřičný",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 12,
+  "vydavatel": "Grada",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Základní příručka práce se dřevem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vsecky-krasy-dreva",
+  "nazev": "Všecky krásy dřeva",
+  "autor": "Martin Patřičný",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 12,
+  "stran": 161,
+  "rok": 2014,
+  "vydavatel": "Grada",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Vyprávění o dřevě, jeho druzích a kráse.",
+  "isbn": "9788024751153",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tajemstvi-dreva",
+  "nazev": "Tajemství dřeva",
+  "autor": "Martin Patřičný",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 12,
+  "stran": 203,
+  "vydavatel": "ISMC Bohemia",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Velká obrazová kniha o dřevu a stromech.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tri-kralovny",
+  "nazev": "Tři královny",
+  "autor": "Martin Šinkovský, Jan Blažek, Ticho762",
+  "zanr": [
+   "Komiks",
+   "Historie"
+  ],
+  "vek": 15,
+  "stran": 80,
+  "rok": 2024,
+  "vydavatel": "Post Bellum",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "velka",
+  "isbn": "9788088656050",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "jiri-slitr-doktor-klavir",
+  "nazev": "Jiří Šlitr – Doktor Klavír",
+  "autor": "Lukáš Berný",
+  "zanr": [
+   "Životopis",
+   "Hudba"
+  ],
+  "vek": 15,
+  "stran": 167,
+  "rok": 2024,
+  "vydavatel": "CPress",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "velka",
+  "popis": "Životopis Jiřího Šlitra, skladatele a druhé půlky dvojice ze Semaforu.",
+  "isbn": "9788026451297",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "jizni-indie",
+  "nazev": "Jižní Indie",
+  "zanr": [
+   "Cestování"
+  ],
+  "vek": 15,
+  "stran": 588,
+  "rok": 2008,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "stredni",
+  "popis": "Turistický průvodce Lonely Planet.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "suchy-slitr",
+  "nazev": "Suchý & Šlitr",
+  "autor": "Pavel Klusák",
+  "zanr": [
+   "Hudba",
+   "Životopis"
+  ],
+  "vek": 15,
+  "stran": 445,
+  "rok": 2024,
+  "vydavatel": "Host",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Divadlo Semafor v letech 1959–1969 a písničky, které změnily českou popmusic.",
+  "isbn": "9788027518135",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "takova-normalni-rodinka",
+  "nazev": "Taková normální rodinka",
+  "autor": "Fan Vavřincová",
+  "zanr": [
+   "Humor",
+   "Román"
+  ],
+  "vek": 12,
+  "vydavatel": "XYZ",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "popis": "Humoristický román o rodině, ve které se nikdo nenudí. Předloha známého televizního seriálu.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zitkovske-bohyne",
+  "nazev": "Žítkovské bohyně",
+  "autor": "Kateřina Tučková",
+  "zanr": [
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 450,
+  "vydavatel": "Host",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "stredni",
+  "popis": "Dora Idesová pátrá po osudu žítkovských léčitelek, ze kterých pocházela i její teta.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "mytologie",
+  "nazev": "Mytologie",
+  "autor": "Imre Trencsényi-Waldapfel",
+  "zanr": [
+   "Mytologie",
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 336,
+  "rok": 1967,
+  "vydavatel": "Odeon",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "popis": "Přehled řeckých a dalších starověkých mýtů.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "naruto-1-naruto-uzumaki",
+  "nazev": "Naruto 1: Naruto Uzumaki",
+  "autor": "Masaši Kišimoto",
+  "serie": "Naruto",
+  "dil": 1,
+  "zanr": [
+   "Manga",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 187,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Kluk, kterému se ve vesnici všichni vyhýbají, se chce stát nejlepším nindžou.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "naruto-2-nejhorsi-klient",
+  "nazev": "Naruto 2: Nejhorší klient",
+  "autor": "Masaši Kišimoto",
+  "serie": "Naruto",
+  "dil": 2,
+  "zanr": [
+   "Manga",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 187,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Druhý díl příběhu o mladých nindžích z Konohy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "naruto-3-pro-sve-sny",
+  "nazev": "Naruto 3: Pro své sny",
+  "autor": "Masaši Kišimoto",
+  "serie": "Naruto",
+  "dil": 3,
+  "zanr": [
+   "Manga",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 203,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Třetí díl příběhu o mladých nindžích z Konohy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "naruto-4-most-hrdinu",
+  "nazev": "Naruto 4: Most hrdinů",
+  "autor": "Masaši Kišimoto",
+  "serie": "Naruto",
+  "dil": 4,
+  "zanr": [
+   "Manga",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 179,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Čtvrtý díl příběhu o mladých nindžích z Konohy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "naruto-5-vyzyvatele",
+  "nazev": "Naruto 5: Vyzyvatelé",
+  "autor": "Masaši Kišimoto",
+  "serie": "Naruto",
+  "dil": 5,
+  "zanr": [
+   "Manga",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 181,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Pátý díl příběhu o mladých nindžích z Konohy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "naruto-6-sakurino-rozhodnuti",
+  "nazev": "Naruto 6: Sakuřino rozhodnutí",
+  "autor": "Masaši Kišimoto",
+  "serie": "Naruto",
+  "dil": 6,
+  "zanr": [
+   "Manga",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 183,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Šestý díl příběhu o mladých nindžích z Konohy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "naruto-7-spravna-cesta",
+  "nazev": "Naruto 7: Správná cesta",
+  "autor": "Masaši Kišimoto",
+  "serie": "Naruto",
+  "dil": 7,
+  "zanr": [
+   "Manga",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 187,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Sedmý díl příběhu o mladých nindžích z Konohy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nositel-zasti",
+  "nazev": "Nositel zášti",
+  "autor": "Gav Thorpe",
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 231,
+  "rok": 2006,
+  "vydavatel": "Polaris",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "mala",
+  "popis": "Temná fantasy ze světa Warhammeru, tentokrát hlavně o trpaslících.",
+  "isbn": "8073320789",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "dedicne-pravo",
+  "nazev": "Dědičné právo",
+  "autor": "Richard A. Knaak",
+  "original": "Birthright",
+  "serie": "Diablo: Válka hříchu",
+  "dil": 1,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 287,
+  "rok": 2011,
+  "vydavatel": "Fantom Print",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "mala",
+  "popis": "Farmář Uldyssian je neprávem obviněn z vražd a objeví v sobě síly, o kterých neměl tušení.",
+  "isbn": "9788073981402",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "hadi-supiny",
+  "nazev": "Hadí šupiny",
+  "autor": "Richard A. Knaak",
+  "original": "Scales of the Serpent",
+  "serie": "Diablo: Válka hříchu",
+  "dil": 2,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 287,
+  "rok": 2012,
+  "vydavatel": "Fantom Print",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "mala",
+  "popis": "Uldyssian bojuje proti Trojjednotě a netuší, kdo ho k úspěchu tajně postrkuje.",
+  "isbn": "9788073981655",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "skryty-prorok",
+  "nazev": "Skrytý prorok",
+  "autor": "Richard A. Knaak",
+  "original": "The Veiled Prophet",
+  "serie": "Diablo: Válka hříchu",
+  "dil": 3,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 287,
+  "rok": 2012,
+  "vydavatel": "Fantom Print",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "mala",
+  "popis": "Závěr trilogie ze světa hry Diablo.",
+  "isbn": "9788073981891",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-1",
+  "nazev": "One-Punch Man 1",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 1,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-2",
+  "nazev": "One-Punch Man 2",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 2,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-3",
+  "nazev": "One-Punch Man 3",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 3,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-4",
+  "nazev": "One-Punch Man 4",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 4,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-5",
+  "nazev": "One-Punch Man 5",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 5,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-6",
+  "nazev": "One-Punch Man 6",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 6,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-7",
+  "nazev": "One-Punch Man 7",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 7,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-8",
+  "nazev": "One-Punch Man 8",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 8,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-9",
+  "nazev": "One-Punch Man 9",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 9,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "one-punch-man-10",
+  "nazev": "One-Punch Man 10",
+  "autor": "ONE, Yusuke Murata",
+  "serie": "One-Punch Man",
+  "dil": 10,
+  "zanr": [
+   "Manga",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Viz Media",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "mala",
+  "popis": "Saitama porazí každého jednou ranou a strašně se u toho nudí. Anglické vydání.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "deadpool-mrtvi-prezidenti",
+  "nazev": "Deadpool: Mrtví prezidenti",
+  "autor": "Gerry Duggan, Brian Posehn",
+  "serie": "Deadpool",
+  "dil": 1,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 136,
+  "rok": 2016,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Mrtví američtí prezidenti vstali z hrobů a uklidit po nich musí ukecaný žoldák Deadpool.",
+  "isbn": "9788074494222",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "deadpool-lovec-dusi",
+  "nazev": "Deadpool: Lovec duší",
+  "autor": "Gerry Duggan, Brian Posehn",
+  "serie": "Deadpool",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 136,
+  "rok": 2016,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Druhá kniha příběhů ukecaného žoldáka.",
+  "isbn": "9788074494239",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "deadpool-hodny-zly-a-osklivy",
+  "nazev": "Deadpool: Hodný, zlý a ošklivý",
+  "autor": "Gerry Duggan, Brian Posehn",
+  "serie": "Deadpool",
+  "dil": 3,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 136,
+  "rok": 2017,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Třetí kniha příběhů ukecaného žoldáka.",
+  "isbn": "9788074494543",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "deadpool-versus-s-h-i-e-l-d",
+  "nazev": "Deadpool versus S.H.I.E.L.D.",
+  "autor": "Gerry Duggan, Brian Posehn",
+  "serie": "Deadpool",
+  "dil": 4,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 136,
+  "rok": 2017,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Čtvrtá kniha příběhů ukecaného žoldáka.",
+  "isbn": "9788074494710",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "deadpool-se-zeni",
+  "nazev": "Deadpool se žení",
+  "autor": "Gerry Duggan, Brian Posehn",
+  "serie": "Deadpool",
+  "dil": 5,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 168,
+  "rok": 2018,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Pátá kniha příběhů ukecaného žoldáka. Tentokrát se svatbou.",
+  "isbn": "9788074495281",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "doctor-strange-cesta-podivnych",
+  "nazev": "Doctor Strange: Cesta podivných",
+  "autor": "Jason Aaron, Chris Bachalo",
+  "serie": "Doctor Strange",
+  "dil": 1,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové"
+  ],
+  "vek": 12,
+  "stran": 133,
+  "rok": 2018,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Nejvyšší čaroděj Země zjišťuje, že kouzlení má svou cenu.",
+  "isbn": "9788074495458",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "doctor-strange-posledni-dny-magie",
+  "nazev": "Doctor Strange: Poslední dny magie",
+  "autor": "Jason Aaron, Chris Bachalo",
+  "serie": "Doctor Strange",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové"
+  ],
+  "vek": 12,
+  "stran": 165,
+  "rok": 2018,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Pokračování, ve kterém jde o samotnou existenci magie.",
+  "isbn": "9788074495786",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vsechny-duvody-sveta-proc-beham",
+  "nazev": "Všechny důvody světa, proč běhám",
+  "autor": "The Oatmeal",
+  "original": "The Terrible and Wonderful Reasons Why I Run Long Distances",
+  "zanr": [
+   "Komiks",
+   "Humor",
+   "Sport"
+  ],
+  "vek": 12,
+  "stran": 147,
+  "rok": 2017,
+  "vydavatel": "BizBooks",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Matthew Inman alias The Oatmeal vtipně kreslí, proč běhá dlouhé tratě.",
+  "isbn": "9788026505839",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sandman-preludia-a-nokturna",
+  "nazev": "Sandman: Preludia a nokturna",
+  "autor": "Neil Gaiman",
+  "original": "Preludes & Nocturnes",
+  "serie": "Sandman",
+  "dil": 1,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Vládce snů uniká po desítkách let ze zajetí a hledá ztracené symboly své moci.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sandman-udobi-mlh",
+  "nazev": "Sandman: Údobí mlh",
+  "autor": "Neil Gaiman",
+  "original": "Season of Mists",
+  "serie": "Sandman",
+  "dil": 4,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Lucifer zavře peklo a klíč od něj předá Vládci snů.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sandman-kratke-zivoty",
+  "nazev": "Sandman: Krátké životy",
+  "autor": "Neil Gaiman",
+  "original": "Brief Lives",
+  "serie": "Sandman",
+  "dil": 7,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Sen a jeho sestra Delirium se vydávají hledat ztraceného bratra.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sandman-blahovolne",
+  "nazev": "Sandman: Blahovolné",
+  "autor": "Neil Gaiman",
+  "original": "The Kindly Ones",
+  "serie": "Sandman",
+  "dil": 9,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 360,
+  "rok": 2011,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Minulost dohání Vládce snů v podobě bohyní pomsty.",
+  "isbn": "9788074490651",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sandman-lovci-snu",
+  "nazev": "Sandman: Lovci snů",
+  "autor": "Neil Gaiman, P. Craig Russell",
+  "original": "The Dream Hunters",
+  "serie": "Sandman",
+  "dil": 12,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 126,
+  "rok": 2015,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "velka",
+  "popis": "Příběh lišky a mladého mnicha ze starého Japonska v kresbě P. Craiga Russella.",
+  "isbn": "9788074493188",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "the-hound-of-the-baskervilles",
+  "nazev": "The Hound of the Baskervilles",
+  "autor": "Arthur Conan Doyle",
+  "zanr": [
+   "Komiks",
+   "Detektivka"
+  ],
+  "vek": 10,
+  "vydavatel": "Campfire",
+  "jazyk": "Angličtina",
+  "barva": 1,
+  "velikost": "velka",
+  "popis": "Pes baskervillský jako komiks v angličtině.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "myty-valka-a-strepy",
+  "nazev": "Mýty: Válka a střepy",
+  "autor": "Bill Willingham, Mark Buckingham",
+  "original": "War and Pieces",
+  "serie": "Mýty",
+  "dil": 11,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "stran": 192,
+  "rok": 2017,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Pohádkové postavy, které žijí v našem světě, se pouštějí do rozhodující války.",
+  "isbn": "9788074494437",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "world-of-warcraft-kniha-prvni",
+  "nazev": "World of Warcraft: Kniha první",
+  "autor": "Walter Simonson",
+  "serie": "World of Warcraft",
+  "dil": 1,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 171,
+  "rok": 2013,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Komiks ze světa hry World of Warcraft. Kreslí Ludo Lullabi a Sandra Hope.",
+  "isbn": "9788074491740",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "world-of-warcraft-kniha-druha",
+  "nazev": "World of Warcraft: Kniha druhá",
+  "autor": "Walter Simonson",
+  "serie": "World of Warcraft",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 172,
+  "rok": 2013,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Komiks ze světa hry World of Warcraft. Kreslí Jon Buran a Mike Bowden.",
+  "isbn": "9788074492129",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "world-of-warcraft-kniha-treti",
+  "nazev": "World of Warcraft: Kniha třetí",
+  "autor": "Walter Simonson",
+  "serie": "World of Warcraft",
+  "dil": 3,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 170,
+  "rok": 2014,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "velka",
+  "popis": "Komiks ze světa hry World of Warcraft. Spolu s Walterem Simonsonem píše Louise Simonson, kreslí Mike Bowden.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "world-of-warcraft-kniha-ctvrta",
+  "nazev": "World of Warcraft: Kniha čtvrtá",
+  "autor": "Walter Simonson",
+  "serie": "World of Warcraft",
+  "dil": 4,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 139,
+  "rok": 2015,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "Komiks ze světa hry World of Warcraft.",
+  "isbn": "9788074493294",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "x-men-kniha-02",
+  "nazev": "X-Men: Kniha 02",
+  "autor": "Chris Claremont, John Byrne",
+  "serie": "X-Men",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Superhrdinové"
+  ],
+  "vek": 12,
+  "stran": 213,
+  "rok": 2006,
+  "vydavatel": "Netopejr",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Mutanti se znovu střetnou s Magnetem, vládcem magnetických polí.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "legie-pan-hor",
+  "nazev": "Legie: Pán hor",
+  "autor": "Kristýna Sněgoňová",
+  "serie": "Legie",
+  "dil": 6,
+  "zanr": [
+   "Sci-fi"
+  ],
+  "vek": 15,
+  "stran": 317,
+  "rok": 2022,
+  "vydavatel": "Epocha",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "mala",
+  "popis": "Díl české vesmírné série, kterou střídavě píšou Kristýna Sněgoňová a František Kotleta.",
+  "isbn": "9788027800766",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "legie-mrtva-schranka",
+  "nazev": "Legie: Mrtvá schránka",
+  "autor": "Kristýna Sněgoňová",
+  "serie": "Legie",
+  "dil": 7,
+  "zanr": [
+   "Sci-fi"
+  ],
+  "vek": 15,
+  "stran": 286,
+  "rok": 2022,
+  "vydavatel": "Epocha",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "mala",
+  "popis": "Díl české vesmírné série, kterou střídavě píšou Kristýna Sněgoňová a František Kotleta.",
+  "isbn": "9788027801015",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "lehke-fantasticno",
+  "nazev": "Lehké fantastično",
+  "autor": "Terry Pratchett",
+  "original": "The Light Fantastic",
+  "serie": "Úžasná Zeměplocha",
+  "dil": 2,
+  "zanr": [
+   "Fantasy",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Talpress",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "mala",
+  "popis": "Na Zeměplochu se řítí rudá hvězda a zachránit ji může jen neschopný mág Mrakoplaš.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sekac",
+  "nazev": "Sekáč",
+  "autor": "Terry Pratchett",
+  "original": "Reaper Man",
+  "serie": "Úžasná Zeměplocha",
+  "dil": 11,
+  "zanr": [
+   "Fantasy",
+   "Humor"
+  ],
+  "vek": 12,
+  "vydavatel": "Talpress",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "mala",
+  "popis": "Smrť dostal výpověď a jde se živit prací na statku.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "draci-doupe-ii",
+  "nazev": "Dračí doupě II",
+  "zanr": [
+   "Hry",
+   "Fantasy"
+  ],
+  "vek": 12,
+  "vydavatel": "Altar",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "Pravidla fantasy hry na hrdiny.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nejhorsi-rodice-na-svete",
+  "nazev": "Nejhorší rodiče na světě",
+  "autor": "David Walliams",
+  "original": "The World's Worst Parents",
+  "zanr": [
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 8,
+  "stran": 300,
+  "rok": 2022,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "popis": "Příběhy o rodičích, se kterými je to horší než s dětmi. Ilustroval Tony Ross.",
+  "isbn": "9788025738801",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "bojovy-andel-alita-1-zrezively-andel",
+  "nazev": "Bojový anděl Alita 1: Zrezivělý anděl",
+  "autor": "Jukito Kiširo",
+  "serie": "Bojový anděl Alita",
+  "dil": 1,
+  "zanr": [
+   "Manga",
+   "Sci-fi"
+  ],
+  "vek": 15,
+  "stran": 430,
+  "rok": 2017,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Doktor Ido najde na smetišti hlavu kyborga a dá jí nové tělo i jméno Alita.",
+  "isbn": "9788074494956",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "z-pekla",
+  "nazev": "Z pekla",
+  "autor": "Alan Moore, Eddie Campbell",
+  "original": "From Hell",
+  "zanr": [
+   "Komiks",
+   "Historie"
+  ],
+  "vek": 15,
+  "stran": 550,
+  "vydavatel": "BB/art",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Rozsáhlý komiks o Jacku Rozparovači a viktoriánském Londýně.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "stastne-a-hruzostrasne",
+  "nazev": "Šťastné a hrůzostrašné",
+  "zanr": [
+   "Horor",
+   "Povídky"
+  ],
+  "vek": 15,
+  "stran": 118,
+  "rok": 2021,
+  "vydavatel": "Malvern",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Šest štědrovečerních hororů od britských klasiků.",
+  "isbn": "9788075303172",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kocici-deniky",
+  "nazev": "Kočičí deníky",
+  "autor": "Džundži Itó",
+  "zanr": [
+   "Manga",
+   "Humor"
+  ],
+  "vek": 12,
+  "stran": 127,
+  "rok": 2023,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Mistr japonského hororu líčí svůj složitý, ale láskyplný vztah ke kočkám.",
+  "isbn": "9788076794153",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "v-oku-lisky",
+  "nazev": "V oku lišky",
+  "autor": "Kata Rina",
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 104,
+  "rok": 2024,
+  "vydavatel": "Labyrint",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "velka",
+  "popis": "Suzu najde v babiččině obchodě s kimony liščí masku, která ji přenese do jiného světa.",
+  "isbn": "9788088378433",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zapadakov",
+  "nazev": "Zapadákov",
+  "autor": "Shuky, 2D",
+  "zanr": [
+   "Komiks",
+   "Hry"
+  ],
+  "vek": 8,
+  "stran": 149,
+  "rok": 2019,
+  "vydavatel": "Rexport",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Westernový komiks, ve kterém sám rozhoduješ, kam se příběh vydá.",
+  "isbn": "9788027064007",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "hobit",
+  "nazev": "Hobit",
+  "autor": "J. R. R. Tolkien",
+  "original": "The Hobbit",
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 8,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Pohodlný hobit Bilbo se nechá vylákat na výpravu s trpaslíky za dračím pokladem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "metro-2033",
+  "nazev": "Metro 2033",
+  "autor": "Dmitry Glukhovsky",
+  "original": "Metro 2033",
+  "serie": "Metro",
+  "dil": 1,
+  "zanr": [
+   "Sci-fi"
+  ],
+  "vek": 15,
+  "stran": 469,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Po jaderné válce přežívají lidé v moskevském metru a mladý Arťom ho musí projít celé.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "placaty-kralik",
+  "nazev": "Placatý králík",
+  "autor": "Bárður Oskarsson",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 3,
+  "stran": 32,
+  "rok": 2014,
+  "vydavatel": "Svojtka & Co.",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "popis": "Pes a krysa najdou ve městě placatého králíka a přemýšlejí, co s ním.",
+  "isbn": "9788025615621",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "mysi-hlidka-podzim-1152",
+  "nazev": "Myší hlídka: Podzim 1152",
+  "autor": "David Petersen",
+  "original": "Mouse Guard: Fall 1152",
+  "serie": "Myší hlídka",
+  "dil": 1,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 8,
+  "vydavatel": "Comics Centrum",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Myši chrání svůj svět před dravci. Tři členové Hlídky přijdou na stopu zradě.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "mysi-hlidka-zima-1152",
+  "nazev": "Myší hlídka: Zima 1152",
+  "autor": "David Petersen",
+  "original": "Mouse Guard: Winter 1152",
+  "serie": "Myší hlídka",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 8,
+  "stran": 192,
+  "rok": 2016,
+  "vydavatel": "Comics Centrum",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "popis": "Myším dochází jídlo i léky a Hlídka vyráží pro zásoby do zasněžené krajiny.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "detektiv-prdelka-a-tajemny-vzkaz-madam-bramburkove",
+  "nazev": "Detektiv Prdelka a tajemný vzkaz madam Brambůrkové",
+  "autor": "Troll",
+  "zanr": [
+   "Pro děti",
+   "Humor",
+   "Detektivka"
+  ],
+  "vek": 6,
+  "stran": 87,
+  "rok": 2018,
+  "vydavatel": "CPress",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "popis": "Obrázková detektivka pro děti s hádankami a slavným detektivem.",
+  "isbn": "9788026420897",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "hlubina-temnych-strachu",
+  "nazev": "Hlubina temných strachů",
+  "autor": "Fran Krause",
+  "original": "Deep Dark Fears",
+  "zanr": [
+   "Komiks",
+   "Horor",
+   "Humor"
+  ],
+  "vek": 12,
+  "stran": 142,
+  "rok": 2015,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Komiksy podle skutečných strachů, které autorovi poslali čtenáři.",
+  "isbn": "9788025716601",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "brloh",
+  "nazev": "Brloh",
+  "autor": "Jan Andersson, Katja Kettu",
+  "zanr": [
+   "Komiks"
+  ],
+  "vek": 15,
+  "stran": 136,
+  "rok": 2020,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "isbn": "9788025733929",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zatopek",
+  "nazev": "Zátopek",
+  "autor": "Jan Novák, Jaromír 99",
+  "zanr": [
+   "Komiks",
+   "Životopis",
+   "Sport"
+  ],
+  "vek": 12,
+  "stran": 199,
+  "rok": 2016,
+  "vydavatel": "Argo, Paseka",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "popis": "…když nemůžeš, tak přidej! Životní příběh Emila Zátopka jako komiks.",
+  "isbn": "9788074327179",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zatim-dobry",
+  "nazev": "Zatím dobrý",
+  "autor": "Jan Novák, Jaromír 99",
+  "zanr": [
+   "Komiks",
+   "Historie"
+  ],
+  "vek": 15,
+  "stran": 250,
+  "rok": 2018,
+  "vydavatel": "Argo, Paseka",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Komiks o bratrech Mašínech a jejich cestě na Západ podle stejnojmenného románu.",
+  "isbn": "9788025726839",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pan-blahos",
+  "nazev": "Pan Blahoš",
+  "autor": "J. R. R. Tolkien",
+  "original": "Mr. Bliss",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "mala",
+  "popis": "Pan Blahoš si koupí žluté auto a hned první vyjížďka se zvrtne. Kreslil sám Tolkien.",
+  "pridano": "2026-12-29",
+  "rok": 2015,
+  "stran": 48,
+  "isbn": "9788025715017"
+ },
+ {
+  "id": "tolkienovy-bitvy",
+  "nazev": "Tolkienovy bitvy",
+  "autor": "David Day",
+  "zanr": [
+   "Fantasy",
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 253,
+  "rok": 2019,
+  "vydavatel": "Fobos",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "popis": "Průvodce bitvami Středozemě.",
+  "isbn": "9788075851727",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tolkienovi-hrdinove",
+  "nazev": "Tolkienovi hrdinové",
+  "autor": "David Day",
+  "zanr": [
+   "Fantasy",
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 256,
+  "rok": 2019,
+  "vydavatel": "Fobos",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "stredni",
+  "popis": "Průvodce hrdiny Tolkienova světa.",
+  "isbn": "9788075851710",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tolkienuv-atlas",
+  "nazev": "Tolkienův atlas",
+  "autor": "David Day",
+  "zanr": [
+   "Fantasy",
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 256,
+  "rok": 2021,
+  "vydavatel": "Fobos",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "stredni",
+  "popis": "Průvodce místy a dějinami Tolkienova světa.",
+  "isbn": "9788027700301",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tolkienovy-temne-sily",
+  "nazev": "Tolkienovy temné síly",
+  "autor": "David Day",
+  "zanr": [
+   "Fantasy",
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 256,
+  "rok": 2021,
+  "vydavatel": "Fobos",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Průvodce zlem a tyranií v Tolkienově světě.",
+  "isbn": "9788027700295",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tolkienovi-hobiti",
+  "nazev": "Tolkienovi hobiti",
+  "autor": "David Day",
+  "zanr": [
+   "Fantasy",
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 192,
+  "rok": 2022,
+  "vydavatel": "Fobos",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Průvodce světem hobitů.",
+  "isbn": "9788027711598",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tolkienovy-legendy-prstenu",
+  "nazev": "Tolkienovy legendy prstenu",
+  "autor": "David Day",
+  "zanr": [
+   "Fantasy",
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 294,
+  "rok": 2022,
+  "vydavatel": "Fobos",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "popis": "Mýty a legendy, které Tolkiena inspirovaly k Pánu prstenů.",
+  "isbn": "9788027711604",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "mala-mama-2",
+  "nazev": "Malá máma 2",
+  "autor": "Lenka Sadvarová",
+  "serie": "Malá máma",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 119,
+  "rok": 2021,
+  "vydavatel": "Ikar",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "popis": "Komiksové historky z mateřství.",
+  "isbn": "9788024946801",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "navrat-z-piskoviste",
+  "nazev": "Návrat z pískoviště",
+  "autor": "Marie König Dudziaková",
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 124,
+  "rok": 2021,
+  "vydavatel": "Paseka",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Kreslené obrazy z mateřského života s nadhledem a ironií.",
+  "isbn": "9788076372160",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "marvel-1602",
+  "nazev": "Marvel 1602",
+  "autor": "Neil Gaiman, Andy Kubert",
+  "zanr": [
+   "Komiks",
+   "Superhrdinové"
+  ],
+  "vek": 12,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "Marvelovští hrdinové se objevují o čtyři století dřív, v alžbětinské Anglii.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "medved-a-liska",
+  "nazev": "Medvěd a liška",
+  "autor": "Tereza Ščerbová",
+  "zanr": [
+   "Komiks"
+  ],
+  "vek": 8,
+  "stran": 76,
+  "rok": 2016,
+  "vydavatel": "Běžíliška",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "isbn": "9788090646704",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ubulena-hromadka-stesti",
+  "nazev": "Ubulená hromádka štěstí",
+  "autor": "Sarah Andersenová",
+  "original": "Big Mushy Happy Lump",
+  "serie": "Sarah's Scribbles",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 12,
+  "stran": 127,
+  "rok": 2017,
+  "vydavatel": "CooBoo",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "stredni",
+  "popis": "Krátké komiksy o každodenních trapasech dospívání a dospělosti.",
+  "isbn": "9788075444226",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kocky-utoci",
+  "nazev": "Kočky útočí",
+  "autor": "Sarah Andersenová",
+  "original": "Herding Cats",
+  "serie": "Sarah's Scribbles",
+  "dil": 3,
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 12,
+  "stran": 109,
+  "rok": 2018,
+  "vydavatel": "CooBoo",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "stredni",
+  "popis": "Další krátké komiksy, tentokrát i s kočkami.",
+  "isbn": "9788075445902",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sherlock-studie-v-ruzove",
+  "nazev": "Sherlock: Studie v růžové",
+  "autor": "Steven Moffat, Mark Gatiss, Jay",
+  "original": "A Study in Pink",
+  "serie": "Sherlock",
+  "dil": 1,
+  "zanr": [
+   "Manga",
+   "Detektivka"
+  ],
+  "vek": 12,
+  "stran": 204,
+  "rok": 2018,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Manga podle prvního dílu televizního seriálu Sherlock.",
+  "isbn": "9788074496493",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "maus",
+  "nazev": "Maus",
+  "autor": "Art Spiegelman",
+  "original": "Maus",
+  "zanr": [
+   "Komiks",
+   "Historie"
+  ],
+  "vek": 12,
+  "stran": 295,
+  "rok": 2012,
+  "vydavatel": "Torst",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Autorův otec vypráví, jak přežil holokaust. Židé jsou tu myši, nacisté kočky. Souborné vydání.",
+  "isbn": "9788072154418",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zahady-kvantoveho-sveta",
+  "nazev": "Záhady kvantového světa",
+  "autor": "Thibault Damour, Mathieu Burniat",
+  "original": "Le Mystère du monde quantique",
+  "zanr": [
+   "Komiks",
+   "Věda"
+  ],
+  "vek": 12,
+  "stran": 159,
+  "rok": 2018,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Komiksová výprava do kvantové fyziky a za jejími objeviteli.",
+  "isbn": "9788025724170",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "bulbem-zachranare",
+  "nazev": "Bulbem záchranáře",
+  "autor": "Vít Samek",
+  "zanr": [
+   "Populárně-naučná"
+  ],
+  "vek": 12,
+  "stran": 248,
+  "rok": 2020,
+  "vydavatel": "Jan Melvil",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Jak zachránit život a stát se superhrdinou. Kniha o první pomoci.",
+  "isbn": "9788075551030",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "tri-kralove",
+  "nazev": "Tři králové",
+  "autor": "Zdeněk Ležák, Michal Kocián",
+  "zanr": [
+   "Komiks",
+   "Historie"
+  ],
+  "vek": 12,
+  "rok": 2017,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "popis": "Balabán, Mašín a Morávek, nejslavnější trojice odboje proti nacistům.",
+  "isbn": "9788025723210",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "americti-bohove",
+  "nazev": "Američtí bohové",
+  "autor": "Neil Gaiman",
+  "original": "American Gods",
+  "zanr": [
+   "Fantasy",
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 463,
+  "vydavatel": "Polaris",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "stredni",
+  "popis": "Stín vyjde z vězení a dostane se do války starých bohů s novými. Vydání k X. výročí.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kniha-hrbitova",
+  "nazev": "Kniha hřbitova",
+  "autor": "Neil Gaiman",
+  "original": "The Graveyard Book",
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 10,
+  "vydavatel": "Polaris",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Chlapce Nika vychovávají duchové na starém hřbitově.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nastesti-ne-mame-mleko",
+  "nazev": "Naštěstí (ne)máme mléko",
+  "autor": "Neil Gaiman",
+  "original": "Fortunately, the Milk…",
+  "zanr": [
+   "Pro děti",
+   "Humor"
+  ],
+  "vek": 6,
+  "stran": 145,
+  "rok": 2015,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Tatínek jde jen pro mléko a vrátí se s neuvěřitelnou historkou. Ilustroval Chris Riddell.",
+  "isbn": "9788000040424",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nikdykde",
+  "nazev": "Nikdykde",
+  "autor": "Mike Carey, Glenn Fabry",
+  "original": "Neverwhere",
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 15,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "velka",
+  "popis": "Komiks podle Gaimanova románu o skrytém Londýně pod Londýnem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ocean-na-konci-ulicky",
+  "nazev": "Oceán na konci uličky",
+  "autor": "Neil Gaiman",
+  "original": "The Ocean at the End of the Lane",
+  "zanr": [
+   "Fantasy",
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 179,
+  "rok": 2013,
+  "vydavatel": "Polaris",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Muž se vrací do míst dětství a vzpomíná na hrůzu i kouzla od sousedního rybníka.",
+  "isbn": "9788073322069",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "odd-a-mrazivi-obri",
+  "nazev": "Odd a mraziví obři",
+  "autor": "Neil Gaiman",
+  "original": "Odd and the Frost Giants",
+  "zanr": [
+   "Pro děti",
+   "Fantasy"
+  ],
+  "vek": 8,
+  "stran": 118,
+  "rok": 2018,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Chlapec Odd pomáhá severským bohům získat zpět Ásgard. Ilustroval Chris Riddell.",
+  "isbn": "9788000050591",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "predbezne-varovani",
+  "nazev": "Předběžné varování",
+  "autor": "Neil Gaiman",
+  "original": "Trigger Warning",
+  "zanr": [
+   "Fantasy",
+   "Povídky"
+  ],
+  "vek": 15,
+  "stran": 282,
+  "vydavatel": "Polaris",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "popis": "Sbírka krátkých textů od pohádek po strašidelné příběhy.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "postrehy-z-posledni-rady",
+  "nazev": "Postřehy z poslední řady",
+  "autor": "Neil Gaiman",
+  "original": "The View from the Cheap Seats",
+  "zanr": [
+   "Eseje"
+  ],
+  "vek": 15,
+  "stran": 505,
+  "rok": 2019,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Výbor esejů, předmluv a projevů o knihách, psaní a lidech.",
+  "isbn": "9788025728970",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "prvni-kniha-hrbitovni",
+  "nazev": "První kniha hřbitovní",
+  "autor": "Neil Gaiman, P. Craig Russell",
+  "original": "The Graveyard Book",
+  "serie": "Kniha hřbitovní",
+  "dil": 1,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 192,
+  "rok": 2016,
+  "vydavatel": "Comics Centrum",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "První polovina komiksové verze Knihy hřbitova.",
+  "isbn": "9788088152156",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "druha-kniha-hrbitovni",
+  "nazev": "Druhá kniha hřbitovní",
+  "autor": "Neil Gaiman, P. Craig Russell",
+  "original": "The Graveyard Book",
+  "serie": "Kniha hřbitovní",
+  "dil": 2,
+  "zanr": [
+   "Komiks",
+   "Fantasy"
+  ],
+  "vek": 10,
+  "stran": 168,
+  "rok": 2017,
+  "vydavatel": "Comics Centrum",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Druhá polovina komiksové verze Knihy hřbitova.",
+  "isbn": "9788088152217",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "severska-mytologie",
+  "nazev": "Severská mytologie",
+  "autor": "Neil Gaiman",
+  "original": "Norse Mythology",
+  "zanr": [
+   "Mytologie"
+  ],
+  "vek": 12,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Příběhy Ódina, Tóra a Lokiho převyprávěné od vzniku světa po Ragnarök.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vrazedna-tajemstvi-a-dalsi-pribehy",
+  "nazev": "Vražedná tajemství a další příběhy",
+  "autor": "Neil Gaiman, John Bolton, P. Craig Russell, Michael Zulli",
+  "zanr": [
+   "Komiks",
+   "Fantasy",
+   "Povídky"
+  ],
+  "vek": 15,
+  "stran": 191,
+  "rok": 2016,
+  "vydavatel": "Crew",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "velka",
+  "popis": "Komiksové verze Gaimanových povídek od tří kreslířů.",
+  "isbn": "9788074493591",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "prijdou-tri-logici-do-baru",
+  "nazev": "Přijdou tři logici do baru…",
+  "autor": "Holger Dambeck",
+  "zanr": [
+   "Věda",
+   "Hry"
+  ],
+  "vek": 12,
+  "stran": 175,
+  "rok": 2018,
+  "vydavatel": "Portál",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "popis": "Sto logických a matematických hádanek.",
+  "isbn": "9788026213802",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "the-elephant-vanishes",
+  "nazev": "The Elephant Vanishes",
+  "autor": "Haruki Murakami",
+  "zanr": [
+   "Povídky"
+  ],
+  "vek": 15,
+  "stran": 327,
+  "vydavatel": "Vintage",
+  "jazyk": "Angličtina",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Sbírka povídek v angličtině.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "algoritmy-pro-zivot",
+  "nazev": "Algoritmy pro život",
+  "autor": "Brian Christian, Tom Griffiths",
+  "original": "Algorithms to Live By",
+  "zanr": [
+   "Populárně-naučná",
+   "Věda"
+  ],
+  "vek": 15,
+  "stran": 399,
+  "rok": 2017,
+  "vydavatel": "Jan Melvil",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Co se dá od počítačových algoritmů naučit pro každodenní rozhodování.",
+  "isbn": "9788075550378",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ilustrovana-teorie-vseho",
+  "nazev": "Ilustrovaná teorie všeho",
+  "autor": "Stephen Hawking",
+  "original": "The Illustrated Theory of Everything",
+  "zanr": [
+   "Věda"
+  ],
+  "vek": 12,
+  "stran": 119,
+  "rok": 2004,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "velka",
+  "popis": "Počátek a osud vesmíru v přednáškách slavného fyzika.",
+  "isbn": "8072035754",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "reky-londyna",
+  "nazev": "Řeky Londýna",
+  "autor": "Ben Aaronovitch",
+  "original": "Rivers of London",
+  "serie": "Řeky Londýna",
+  "dil": 1,
+  "zanr": [
+   "Fantasy",
+   "Detektivka"
+  ],
+  "vek": 15,
+  "stran": 275,
+  "rok": 2015,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Londýnský policista vyslechne ducha a stane se učněm posledního čaroděje v zemi.",
+  "isbn": "9788025715499",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "temna-hmota",
+  "nazev": "Temná hmota",
+  "autor": "Blake Crouch",
+  "original": "Dark Matter",
+  "zanr": [
+   "Sci-fi"
+  ],
+  "vek": 15,
+  "stran": 319,
+  "rok": 2017,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Fyzik se po únosu probudí v životě, který nežil, a hledá cestu zpět ke své rodině.",
+  "isbn": "9788024257556",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "robokalypsa",
+  "nazev": "Robokalypsa",
+  "autor": "Daniel H. Wilson",
+  "original": "Robopocalypse",
+  "zanr": [
+   "Sci-fi"
+  ],
+  "vek": 15,
+  "stran": 371,
+  "rok": 2013,
+  "vydavatel": "Knižní klub",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "popis": "Umělá inteligence Archos obrátí stroje proti lidem a ti se začnou bránit.",
+  "isbn": "9788024238012",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "denicek-moderniho-fotra",
+  "nazev": "Deníček moderního fotra",
+  "autor": "Dominik Landsman",
+  "serie": "Deníček moderního fotra",
+  "dil": 1,
+  "zanr": [
+   "Humor"
+  ],
+  "vek": 15,
+  "vydavatel": "Ikar",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Zápisky otce, kterému se narodil syn a s ním spousta katastrof.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "denicek-moderniho-fotra-2",
+  "nazev": "Deníček moderního fotra 2",
+  "autor": "Dominik Landsman",
+  "serie": "Deníček moderního fotra",
+  "dil": 2,
+  "zanr": [
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 190,
+  "vydavatel": "Ikar",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Pánbůh mi to oplatil na dětech. Pokračování otcovských historek.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "hloupy-zert-a-jine-pribehy",
+  "nazev": "Hloupý žert a jiné příběhy",
+  "autor": "Edward Gorey",
+  "zanr": [
+   "Komiks",
+   "Humor"
+  ],
+  "vek": 12,
+  "stran": 134,
+  "rok": 2015,
+  "vydavatel": "Dokořán",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "popis": "Kreslené příběhy plné černého humoru a viktoriánské ponurosti.",
+  "isbn": "9788073637071",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pribeh-lasky",
+  "nazev": "Příběh lásky",
+  "autor": "Jan Budař",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 6,
+  "stran": 92,
+  "vydavatel": "XYZ",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "vanocni-prasatko",
+  "nazev": "Vánoční prasátko",
+  "autor": "J. K. Rowlingová",
+  "original": "The Christmas Pig",
+  "zanr": [
+   "Pro děti",
+   "Fantasy"
+  ],
+  "vek": 8,
+  "stran": 298,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "popis": "Jack se na Štědrý večer vydává do země ztracených věcí pro svého plyšáka.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "najdete-si-sveho-martana",
+  "nazev": "Najděte si svého marťana",
+  "autor": "Marek Herman",
+  "zanr": [
+   "Osobní rozvoj"
+  ],
+  "vek": 15,
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Co jste vždycky chtěli vědět o psychologii, a báli jste se zeptat.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "percy-jackson-zlodej-blesku",
+  "nazev": "Percy Jackson: Zloděj blesku",
+  "autor": "Rick Riordan",
+  "original": "The Lightning Thief",
+  "serie": "Percy Jackson",
+  "dil": 1,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 10,
+  "vydavatel": "Fragment",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Percy zjistí, že je synem řeckého boha, a musí najít Diův ukradený blesk.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "prasina",
+  "nazev": "Prašina",
+  "autor": "Vojtěch Matocha",
+  "serie": "Prašina",
+  "dil": 1,
+  "zanr": [
+   "Fantasy",
+   "Dobrodružná"
+  ],
+  "vek": 10,
+  "stran": 260,
+  "vydavatel": "Paseka",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "V pražské čtvrti Prašina nefunguje elektřina a Jirka tam hledá dědečkovo tajemství.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "idiot",
+  "nazev": "Idiot",
+  "autor": "F. M. Dostojevskij",
+  "original": "Idiot",
+  "zanr": [
+   "Klasika",
+   "Román"
+  ],
+  "vek": 15,
+  "vydavatel": "Lidové nakladatelství",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Dobrosrdečný kníže Myškin se vrací do Petrohradu, kde mu jeho čistota nepomáhá.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "darky-z-prirody",
+  "nazev": "Dárky z přírody",
+  "autor": "Anne Rogge",
+  "zanr": [
+   "Řemesla a hobby"
+  ],
+  "vek": 10,
+  "stran": 144,
+  "rok": 2014,
+  "vydavatel": "Grada",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "stredni",
+  "popis": "Nápady na dárky z přírodních materiálů po celý rok.",
+  "isbn": "9788024750118",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "cisty",
+  "nazev": "Čistý",
+  "autor": "Andrew Miller",
+  "original": "Pure",
+  "zanr": [
+   "Román",
+   "Historie"
+  ],
+  "vek": 15,
+  "stran": 355,
+  "rok": 2013,
+  "vydavatel": "Host",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Mladý inženýr má v předrevoluční Paříži zrušit přeplněný hřbitov Neviňátek.",
+  "isbn": "9788072948185",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "matematika-do-kapsy",
+  "nazev": "Matematika do kapsy",
+  "autor": "Jiří Lošťák",
+  "zanr": [
+   "Učebnice"
+  ],
+  "vek": 12,
+  "stran": 271,
+  "vydavatel": "FIN",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "mala",
+  "popis": "Kapesní přehled matematiky.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kralovska-stvanice",
+  "nazev": "Královská štvanice",
+  "autor": "Jan Bauer",
+  "zanr": [
+   "Detektivka",
+   "Historie"
+  ],
+  "vek": 15,
+  "vydavatel": "Brána",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "popis": "Historická detektivka s královským soudcem Melicharem.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "erebus",
+  "nazev": "Erebus",
+  "autor": "Michael Palin",
+  "original": "Erebus: The Story of a Ship",
+  "zanr": [
+   "Historie",
+   "Cestování"
+  ],
+  "vek": 15,
+  "stran": 380,
+  "rok": 2019,
+  "vydavatel": "Pangea",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Příběh lodi, která zmizela s Franklinovou výpravou v Arktidě. Napsal ho člen Monty Pythonu.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "destrukcni-denicek-do-kapsy",
+  "nazev": "Destrukční deníček do kapsy",
+  "autor": "Keri Smithová",
+  "zanr": [
+   "Hry"
+  ],
+  "vek": 10,
+  "vydavatel": "CooBoo",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "mala",
+  "popis": "Deník, který se má poškrábat, potrhat a polít.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "komturova-smrt",
+  "nazev": "Komturova smrt",
+  "autor": "Haruki Murakami",
+  "original": "Kišidančó goroši",
+  "zanr": [
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 742,
+  "rok": 2018,
+  "vydavatel": "Odeon",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Portrétista najde na půdě skrytý obraz a začnou se dít podivné věci.",
+  "isbn": "9788020718617",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "spisovatel-jako-povolani",
+  "nazev": "Spisovatel jako povolání",
+  "autor": "Haruki Murakami",
+  "zanr": [
+   "Eseje"
+  ],
+  "vek": 15,
+  "stran": 229,
+  "rok": 2017,
+  "vydavatel": "Odeon",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "stredni",
+  "popis": "Murakami o tom, jak a proč píše.",
+  "isbn": "9788020717610",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "co-kdyby",
+  "nazev": "Co kdyby?",
+  "autor": "Randall Munroe",
+  "original": "What If?",
+  "serie": "Co kdyby?",
+  "dil": 1,
+  "zanr": [
+   "Věda",
+   "Humor"
+  ],
+  "vek": 10,
+  "stran": 317,
+  "rok": 2014,
+  "vydavatel": "Práh",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Vážné vědecké odpovědi na absurdní hypotetické otázky.",
+  "isbn": "9788072525393",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "co-kdyby-2",
+  "nazev": "Co kdyby? 2",
+  "autor": "Randall Munroe",
+  "original": "What If? 2",
+  "serie": "Co kdyby?",
+  "dil": 2,
+  "zanr": [
+   "Věda",
+   "Humor"
+  ],
+  "vek": 10,
+  "stran": 367,
+  "rok": 2023,
+  "vydavatel": "Práh",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "popis": "Další vážné vědecké odpovědi na absurdní hypotetické otázky.",
+  "isbn": "9788072527915",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ulice-zahadnych-tajemstvi",
+  "nazev": "Ulice Záhadných tajemství",
+  "autor": "John Irving",
+  "original": "Avenue of Mysteries",
+  "zanr": [
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 524,
+  "rok": 2016,
+  "vydavatel": "Odeon",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Spisovatel Juan Diego cestuje na Filipíny a vrací se k dětství na mexickém smetišti.",
+  "isbn": "9788020717009",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "atentat-na-reinharda-heydricha",
+  "nazev": "Atentát na Reinharda Heydricha",
+  "autor": "Miroslav Ivanov",
+  "zanr": [
+   "Historie"
+  ],
+  "vek": 15,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Literatura faktu o atentátu na zastupujícího říšského protektora.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "odlouceni-zjara",
+  "nazev": "Odloučeni zjara",
+  "autor": "Agatha Christie",
+  "original": "Absent in the Spring",
+  "zanr": [
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 213,
+  "rok": 2019,
+  "vydavatel": "Ikar",
+  "jazyk": "Čeština",
+  "barva": 2,
+  "velikost": "stredni",
+  "popis": "Žena uvízne v poušti a poprvé se podívá na vlastní život. Vyšlo pod pseudonymem Mary Westmacott.",
+  "isbn": "9788024940038",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "zidovsky-policejni-klub",
+  "nazev": "Židovský policejní klub",
+  "autor": "Michael Chabon",
+  "original": "The Yiddish Policemen's Union",
+  "zanr": [
+   "Detektivka",
+   "Sci-fi"
+  ],
+  "vek": 15,
+  "stran": 394,
+  "vydavatel": "Odeon",
+  "jazyk": "Čeština",
+  "barva": 7,
+  "velikost": "stredni",
+  "popis": "Detektiv vyšetřuje vraždu v židovském městě na Aljašce, které v naší historii nevzniklo.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "navsteva-z-praveku",
+  "nazev": "Návštěva z pravěku",
+  "autor": "Petr Ginz",
+  "zanr": [
+   "Dobrodružná",
+   "Klasika"
+  ],
+  "vek": 10,
+  "stran": 155,
+  "rok": 2007,
+  "vydavatel": "Nakladatelství Franze Kafky",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "popis": "Dobrodružný román, který napsal a ilustroval židovský chlapec zavražděný v šestnácti letech v Osvětimi.",
+  "isbn": "9788086911144",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "jediny",
+  "nazev": "Jediný",
+  "autor": "Richard Bach",
+  "original": "One",
+  "zanr": [
+   "Román"
+  ],
+  "vek": 15,
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Autor a jeho žena potkávají sami sebe v životech, které mohli prožít.",
+  "pridano": "2026-12-29",
+  "vydavatel": "Synergie"
+ },
+ {
+  "id": "tajna-historie-twin-peaks",
+  "nazev": "Tajná historie Twin Peaks",
+  "autor": "Mark Frost",
+  "original": "The Secret History of Twin Peaks",
+  "zanr": [
+   "Detektivka"
+  ],
+  "vek": 15,
+  "stran": 359,
+  "rok": 2017,
+  "vydavatel": "Jota",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "Tajný spis o městečku ze slavného seriálu od jeho spolutvůrce.",
+  "isbn": "9788075651518",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "jeden-kopecek-smoulovy",
+  "nazev": "Jeden kopeček šmoulový",
+  "autor": "Marie Doležalová, Eliška Podzimková",
+  "zanr": [
+   "Humor"
+  ],
+  "vek": 12,
+  "stran": 190,
+  "rok": 2018,
+  "vydavatel": "Motto",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "popis": "Vzpomínky na dětství v devadesátých letech.",
+  "isbn": "9788026713555",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "losos-meho-pradedecka",
+  "nazev": "Losos mého pradědečka",
+  "autor": "Svatopluk Čech",
+  "zanr": [
+   "Klasika",
+   "Humor",
+   "Povídky"
+  ],
+  "vek": 12,
+  "stran": 289,
+  "rok": 1958,
+  "vydavatel": "Mladá fronta",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "mala",
+  "popis": "Výbor humoresek, fejetonů a satirických črt.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "hovory-s-t-g-masarykem",
+  "nazev": "Hovory s T. G. Masarykem",
+  "autor": "Karel Čapek",
+  "zanr": [
+   "Klasika",
+   "Životopis"
+  ],
+  "vek": 15,
+  "vydavatel": "Fr. Borový, Čin",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "popis": "Prezident Masaryk vypráví Karlu Čapkovi o svém životě a myšlení.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "jonathan-strange-pan-norrell",
+  "nazev": "Jonathan Strange & pan Norrell",
+  "autor": "Susanna Clarková",
+  "original": "Jonathan Strange & Mr Norrell",
+  "zanr": [
+   "Fantasy",
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 703,
+  "rok": 2007,
+  "vydavatel": "Alman",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Dva soupeřící čarodějové vracejí magii do Anglie za napoleonských válek.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "nick-carter-kral-zlodeju-a-jine-pribehy",
+  "nazev": "Nick Carter: Král zlodějů a jiné příběhy",
+  "serie": "Nick Carter",
+  "zanr": [
+   "Detektivka",
+   "Povídky"
+  ],
+  "vek": 12,
+  "vydavatel": "XYZ",
+  "jazyk": "Čeština",
+  "barva": 9,
+  "velikost": "stredni",
+  "popis": "Příběhy největšího amerického detektiva ze starých sešitových románů.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "damsky-gambit",
+  "nazev": "Dámský gambit",
+  "autor": "Walter Tevis",
+  "original": "The Queen's Gambit",
+  "zanr": [
+   "Román"
+  ],
+  "vek": 15,
+  "stran": 299,
+  "rok": 2021,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Sirotek Beth objeví šachy a stane se hvězdou, i když bojuje se závislostí.",
+  "isbn": "9788025736005",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "bronzovy-poklad",
+  "nazev": "Bronzový poklad",
+  "autor": "Eduard Štorch",
+  "zanr": [
+   "Klasika",
+   "Dobrodružná",
+   "Historie"
+  ],
+  "vek": 10,
+  "vydavatel": "Albatros",
+  "jazyk": "Čeština",
+  "barva": 6,
+  "velikost": "stredni",
+  "popis": "Dobrodružství z doby bronzové.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pan-voskovec-z-manhattanu",
+  "nazev": "Pan Voskovec z Manhattanu",
+  "autor": "Jiří Suchý, Ondřej Suchý",
+  "zanr": [
+   "Životopis"
+  ],
+  "vek": 15,
+  "stran": 117,
+  "rok": 2016,
+  "vydavatel": "Ikar",
+  "jazyk": "Čeština",
+  "barva": 3,
+  "velikost": "stredni",
+  "popis": "Vzpomínky bratří Suchých na Jiřího Voskovce.",
+  "isbn": "9788024932637",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "korespondence-i",
+  "nazev": "Korespondence I",
+  "autor": "Jiří Voskovec, Jan Werich",
+  "serie": "Korespondence",
+  "dil": 1,
+  "zanr": [
+   "Životopis"
+  ],
+  "vek": 15,
+  "stran": 351,
+  "rok": 2007,
+  "vydavatel": "Akropolis",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Dopisy, které si V + W psali přes oceán.",
+  "isbn": "8073040751",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "pulstoleti-s-cimrmanem",
+  "nazev": "Půlstoletí s Cimrmanem",
+  "autor": "Zdeněk Svěrák",
+  "zanr": [
+   "Humor",
+   "Film a divadlo"
+  ],
+  "vek": 12,
+  "stran": 123,
+  "vydavatel": "Paseka",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Legendární divadlo z odvrácené strany. Spolu se Svěrákem vzpomínají i jeho kolegové.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "klub-divnych-deti",
+  "nazev": "Klub divných dětí",
+  "autor": "Petra Soukupová",
+  "zanr": [
+   "Pro děti"
+  ],
+  "vek": 8,
+  "stran": 207,
+  "vydavatel": "Host",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "velka",
+  "popis": "Čtyři děti, které jinam nezapadají, najdou jedno druhé.",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "proc-mama-nadava",
+  "nazev": "Proč máma nadává",
+  "autor": "Gill Sims",
+  "original": "Why Mummy Swears",
+  "zanr": [
+   "Humor"
+  ],
+  "vek": 15,
+  "stran": 364,
+  "rok": 2019,
+  "vydavatel": "Motto",
+  "jazyk": "Čeština",
+  "barva": 1,
+  "velikost": "stredni",
+  "popis": "Deník rozčílené matky, která jde do nové práce.",
+  "isbn": "9788026714538",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "inteligentni-kocka",
+  "nazev": "Inteligentní kočka",
+  "autor": "Sally Morganová",
+  "zanr": [
+   "Populárně-naučná"
+  ],
+  "vek": 10,
+  "stran": 192,
+  "rok": 2019,
+  "vydavatel": "Esence",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Jak kočky myslí a co všechno dokážou.",
+  "isbn": "9788075498632",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "sirotcinec-slecny-peregrinove-pro-podivne-deti",
+  "nazev": "Sirotčinec slečny Peregrinové pro podivné děti",
+  "autor": "Ransom Riggs",
+  "original": "Miss Peregrine's Home for Peculiar Children",
+  "serie": "Sirotčinec slečny Peregrinové",
+  "dil": 1,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 355,
+  "rok": 2012,
+  "vydavatel": "Jota",
+  "jazyk": "Čeština",
+  "barva": 10,
+  "velikost": "stredni",
+  "popis": "Jacob najde na velšském ostrově děti se zvláštními schopnostmi. Doplněno starými fotografiemi.",
+  "isbn": "9788074620195",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "antialkoran",
+  "nazev": "Antialkorán",
+  "autor": "Patrik Ouředník",
+  "zanr": [
+   "Eseje"
+  ],
+  "vek": 15,
+  "stran": 84,
+  "rok": 2017,
+  "vydavatel": "Volvox Globator",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "stredni",
+  "popis": "Nejasný svět T. H. Eseje o islámu, svobodě a náboženství.",
+  "isbn": "9788075113597",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "jiny-t-g-m",
+  "nazev": "Jiný T. G. M.",
+  "autor": "Pavel Kosatík",
+  "zanr": [
+   "Životopis",
+   "Historie"
+  ],
+  "vek": 15,
+  "stran": 391,
+  "rok": 2018,
+  "vydavatel": "Paseka",
+  "jazyk": "Čeština",
+  "barva": 5,
+  "velikost": "velka",
+  "popis": "Životopis prezidenta Masaryka z méně známých stránek.",
+  "isbn": "9788074329197",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "ruze-pro-algernon",
+  "nazev": "Růže pro Algernon",
+  "autor": "Daniel Keyes",
+  "original": "Flowers for Algernon",
+  "zanr": [
+   "Sci-fi",
+   "Klasika"
+  ],
+  "vek": 15,
+  "stran": 248,
+  "rok": 2016,
+  "vydavatel": "Argo",
+  "jazyk": "Čeština",
+  "barva": 8,
+  "velikost": "stredni",
+  "popis": "Mentálně postižený Charlie se po operaci stane géniem a píše si o tom deník.",
+  "isbn": "9788025719053",
+  "pridano": "2026-12-29"
+ },
+ {
+  "id": "kniha-pratelstvi",
+  "nazev": "Kniha přátelství",
+  "jazyk": "Čeština",
+  "barva": 4,
+  "velikost": "mala",
+  "pridano": "2026-12-29"
+ }
+]

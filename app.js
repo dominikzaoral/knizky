@@ -51,7 +51,7 @@ function filtruj() {
     c = $('f-stav').value, m = $('f-misto').value, r = RAZENI[$('f-razeni').value] || podleAutora;
   videt = knihy.filter(k => {
     const text = bez([k.nazev, k.original, k.autor, k.ilustrator, k.serie, k.vydavatel, k.isbn, ...(k.zanr || [])].join(' '));
-    return slova.every(s => text.includes(s)) && (!z || (k.zanr || []).includes(z)) && (!v || (k.vek || 0) <= v)
+    return slova.every(s => text.includes(s)) && (!z || (k.zanr || []).includes(z)) && (!v || k.vek <= v)
       && (!c || (c === 'ne' ? k.stav !== 'prectena' : k.stav === c)) && (!m || k.umisteni === m);
   }).sort((a, b) => r(a, b) || cs(a.nazev, b.nazev));
   $('zrus').hidden = !(slova.length || z || v || c || m);

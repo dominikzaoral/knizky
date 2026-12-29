@@ -44,7 +44,7 @@ background:linear-gradient(90deg,#0003,#0000 5px calc(100% - 7px),#ffffff40 calc
 .s2>span{--d:linear-gradient(#0003 0 9px,#0000 0)}
 .s3>span{--d:linear-gradient(#0000 calc(100% - 9px),#ffffff59 0)}
 .spine b{flex:1;font:400 16px/1.1 var(--h)}
-.spine small{font-size:12px;line-height:1.1;white-space:nowrap}
+.spine small{font-size:12px;line-height:1.1;max-height:45%}
 .spine.off{opacity:.5}
 .spine,.card{transition:transform .15s}
 

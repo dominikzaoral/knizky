@@ -18,7 +18,7 @@ Nepovinné: `autor` („Jméno Příjmení“, víc oddělit čárkou; řadí se
 `serie`, `dil`, `zanr` [texty], `vek`, `stran`, `rok`, `vydavatel`, `jazyk`, `ilustrator`, `isbn` (jen číslice),
 `stav` (`prectena`, `rozectena`, `chci`), `hodnoceni` 1–10, `velikost` (`mala`, `stredni`, `velka` – výška na polici),
 `umisteni`, `popis`, `poznamka`, `odkaz` (https), `foto` (`fotky/…jpg`), `barva` 1–10 (obálka bez fotky),
-`pujceno` true, `pridano` RRRR-MM-DD. Šířka hřbetu na polici se počítá z `stran`.
+`pujceno` true, `pridano` RRRR-MM-DD. Šířka hřbetu na polici se počítá z `stran`. Knížku bez `vek` filtr podle věku neukáže.
 
 Všechno v repozitáři je veřejné: nepsat, komu je knížka půjčená ani kde bydlí.
 
