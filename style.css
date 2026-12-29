@@ -23,6 +23,20 @@ input,select,textarea{width:100%;min-height:44px;padding:8px 10px;border:2px sol
 label{display:grid;gap:4px;font-size:14px;color:var(--soft);align-content:start}
 label input,label select,label textarea{font-size:16px;color:var(--ink)}
 
+/* domácnosti a knihovny */
+.mista{background:light-dark(#12303f,#081720);color:#e3f0f2}
+.mista>div{display:flex;flex-wrap:wrap;gap:0 4px}
+.mista button:first-child{margin-left:-16px}
+.mista button{border:0;border-bottom:4px solid transparent;border-radius:0;padding:10px 16px 6px}
+.mista button:hover{background:#ffffff1f}
+.mista [aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.mista :focus-visible{outline-color:#fff;outline-offset:-3px}
+.knihovny{display:flex;flex-wrap:wrap;gap:8px;padding-top:18px}
+.knihovny button{border-color:var(--line);background:var(--card)}
+.knihovny [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.knihovny small{font-size:14px;font-weight:400;font-variant-numeric:tabular-nums}
+.jinde{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-bottom:16px}
+
 .top{display:flex;flex-wrap:wrap;align-items:end;gap:8px 20px;padding-top:clamp(20px,3vw,36px)}
 .top p{color:var(--soft);padding-bottom:4px}
 .views{margin-left:auto;display:flex;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
@@ -111,6 +125,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .foot{display:flex;flex-wrap:wrap;gap:10px}.foot .del{margin-left:auto}
 
 @media(max-width:700px){
+.mista button{padding-inline:12px}.mista button:first-child{margin-left:-12px}
 .views{margin-left:0;width:100%}.views button{flex:1 1 auto;padding-inline:6px}
 .filters{grid-template-columns:1fr 1fr}
 

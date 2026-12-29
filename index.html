@@ -9,9 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Rubik:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
+<nav class="mista" aria-label="Domácnost"><div class="wrap" id="domacnosti"></div></nav>
 <header class="wrap top">
   <h1>Naše knížky</h1>
   <p id="pocet" aria-live="polite">Načítám…</p>
@@ -22,13 +23,14 @@
     <button data-view="prani">Přání</button>
   </div>
 </header>
+<div class="wrap knihovny" id="knihovny" role="group" aria-label="Knihovna" hidden></div>
 
 <form class="wrap filters" id="filtry" autocomplete="off">
   <label class="wide">Hledat<input id="f-text" type="search" placeholder="Název, autor, série, ISBN"></label>
   <label>Žánr<select id="f-zanr"><option value="">Všechny</option></select></label>
   <label>Věk čtenáře<select id="f-vek"><option value="">Nezáleží</option><option value="3">3 roky</option><option value="6">6 let</option><option value="8">8 let</option><option value="10">10 let</option><option value="12">12 let</option><option value="15">15 let</option></select></label>
   <label>Čtení<select id="f-stav"><option value="">Všechny</option><option value="ne">Ještě nepřečtené</option><option value="chci">Chceme přečíst</option><option value="rozectena">Rozečtené</option><option value="prectena">Přečtené</option></select></label>
-  <label hidden>Kde stojí<select id="f-misto"><option value="">Kdekoli</option></select></label>
+  <label hidden>Police<select id="f-misto"><option value="">Kdekoli</option></select></label>
   <label>Řadit podle<select id="f-razeni"><option value="autor">Autora</option><option value="nazev">Názvu</option><option value="misto">Místa v knihovně</option><option value="hodnoceni">Hodnocení</option><option value="stran">Počtu stran</option><option value="rok">Roku vydání</option><option value="pridano">Naposledy přidané</option></select></label>
   <div class="acts">
     <button type="button" id="losuj" class="main">Vyber knížku</button>
@@ -48,7 +50,7 @@
 
 <dialog id="detail" aria-labelledby="d-nazev"></dialog>
 <dialog id="uprava" aria-labelledby="u-nadpis"></dialog>
-<script src="app.js?v=3"></script>
-<script src="sprava.js?v=2"></script>
+<script src="app.js?v=4"></script>
+<script src="sprava.js?v=3"></script>
 </body>
 </html>

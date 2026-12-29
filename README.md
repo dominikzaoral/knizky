@@ -17,10 +17,11 @@ Povinné: `id` (malá písmena, číslice, pomlčky, neměnit – je v odkazech)
 Nepovinné: `autor` („Jméno Příjmení“, víc oddělit čárkou; řadí se podle posledního slova prvního autora), `original`,
 `serie`, `dil`, `zanr` [texty], `vek`, `stran`, `rok`, `vydavatel`, `jazyk`, `ilustrator`, `isbn` (jen číslice),
 `stav` (`prectena`, `rozectena`, `chci`), `hodnoceni` 1–10, `velikost` (`mala`, `stredni`, `velka` – výška na polici),
-`umisteni` (od největšího celku po nejmenší, oddělené čárkou: „Pracovna, vyšší police, 5. zleva: Romány a povídky“; filtr nabízí první dvě části), `popis`, `poznamka`, `odkaz` (https), `foto` (`fotky/…jpg`), `barva` 1–10 (obálka bez fotky),
+`domacnost` („Doma“, „Chalupa“, další se v horním přepínači objeví samy; pevné pořadí je v `DOMACNOSTI` v `app.js`),
+`umisteni` (knihovna, police, místo, oddělené čárkou: „Pracovna, vyšší police, 5. zleva: Romány a povídky“; první část je v přepínači knihoven, druhá ve filtru Police), `popis`, `poznamka`, `odkaz` (https), `foto` (`fotky/…jpg`), `barva` 1–10 (obálka bez fotky),
 `pujceno` true, `prani` true (na seznamu přání, zatím ji nemáme, nepočítá se do knihovny), `pridano` RRRR-MM-DD. Šířka hřbetu na polici se počítá z `stran`. Knížku bez `vek` filtr podle věku neukáže.
 
-Všechno v repozitáři je veřejné: nepsat, komu je knížka půjčená ani kde bydlí.
+Všechno v repozitáři je veřejné: nepsat, komu je knížka půjčená ani kde bydlí. Domácnosti pojmenovat obecně, bez obce a adresy.
 
 ## Úpravy
 - **Na stránce:** Správa katalogu a klíč z GitHubu (fine-grained token, jen tento repozitář, Contents: Read and write).

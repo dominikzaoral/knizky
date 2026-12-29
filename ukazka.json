@@ -12,6 +12,8 @@
   "stav": "prectena",
   "hodnoceni": 9,
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, horní police",
   "popis": "Pohodlný hobit Bilbo se nechá vylákat na výpravu s trpaslíky za dračím pokladem.",
   "jazyk": "Čeština",
   "pridano": "2026-12-01"
@@ -31,6 +33,8 @@
   "stav": "prectena",
   "hodnoceni": 10,
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, dolní police",
   "popis": "Frodo dostává prsten, který se musí zničit, a s osmi společníky vyráží na jih.",
   "jazyk": "Čeština",
   "pridano": "2026-12-02"
@@ -49,6 +53,8 @@
   "stran": 360,
   "stav": "rozectena",
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Dětský pokoj",
   "popis": "Společenstvo se rozpadlo a každý z jeho členů jde svou cestou.",
   "jazyk": "Čeština",
   "pridano": "2026-12-03"
@@ -66,6 +72,8 @@
   "vek": 12,
   "stran": 410,
   "velikost": "stredni",
+  "domacnost": "Chalupa",
+  "umisteni": "Světnice",
   "popis": "Válka o Prsten vrcholí před branami Mordoru.",
   "jazyk": "Čeština",
   "pridano": "2026-12-04"
@@ -86,6 +94,8 @@
   "stav": "prectena",
   "hodnoceni": 8,
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, horní police",
   "popis": "Harry se v den jedenáctých narozenin dozví, že je čaroděj.",
   "jazyk": "Čeština",
   "pridano": "2026-12-05"
@@ -105,6 +115,8 @@
   "stran": 290,
   "stav": "chci",
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, horní police",
   "popis": "V Bradavicích kdosi otevřel komnatu, o které se jen šeptalo.",
   "jazyk": "Čeština",
   "pridano": "2026-12-06"
@@ -123,6 +135,7 @@
   "stav": "prectena",
   "hodnoceni": 9,
   "velikost": "mala",
+  "domacnost": "Doma",
   "popis": "Letec ztroskotaný v poušti potká chlapce z malé planetky.",
   "jazyk": "Čeština",
   "pridano": "2026-12-07"
@@ -139,6 +152,8 @@
   "vek": 14,
   "stran": 110,
   "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Dětský pokoj",
   "popis": "Hra, která dala světu slovo robot.",
   "jazyk": "Čeština",
   "pridano": "2026-12-08"
@@ -155,6 +170,8 @@
   "stran": 260,
   "stav": "chci",
   "velikost": "stredni",
+  "domacnost": "Chalupa",
+  "umisteni": "Světnice",
   "popis": "Lidé objeví učenlivé mloky a naučí je víc, než by bylo zdrávo.",
   "jazyk": "Čeština",
   "pridano": "2026-12-09"
@@ -172,6 +189,8 @@
   "stav": "prectena",
   "hodnoceni": 8,
   "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, horní police",
   "popis": "Vyprávění o štěněti s vlastními fotografiemi a kresbami autora.",
   "jazyk": "Čeština",
   "pridano": "2026-12-10"
@@ -186,6 +205,8 @@
   "vek": 12,
   "stran": 300,
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, horní police",
   "popis": "Obrazy venkovského života kolem moudré a laskavé babičky.",
   "jazyk": "Čeština",
   "pridano": "2026-12-11"
@@ -203,6 +224,8 @@
   "stav": "prectena",
   "hodnoceni": 8,
   "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, dolní police",
   "popis": "Kreslené příběhy pěti chlapců z klubu, kteří hrají vždycky čestně.",
   "jazyk": "Čeština",
   "pridano": "2026-12-12"
@@ -220,6 +243,8 @@
   "stav": "prectena",
   "hodnoceni": 10,
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Dětský pokoj",
   "popis": "Sluha s neobvyklými nápady obrátí život svého pána naruby.",
   "jazyk": "Čeština",
   "pridano": "2026-12-13",
@@ -238,6 +263,8 @@
   "stran": 200,
   "stav": "rozectena",
   "velikost": "mala",
+  "domacnost": "Chalupa",
+  "umisteni": "Světnice",
   "popis": "Země byla zbourána kvůli hyperprostorové dálnici a Arthur Dent má na sobě župan.",
   "jazyk": "Čeština",
   "pridano": "2026-12-14"
@@ -253,6 +280,8 @@
   "vek": 15,
   "stran": 560,
   "velikost": "stredni",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, horní police",
   "popis": "Chudý student spáchá vraždu a zjišťuje, že před sebou neuteče.",
   "jazyk": "Čeština",
   "pridano": "2026-12-15"
@@ -270,6 +299,8 @@
   "stav": "prectena",
   "hodnoceni": 8,
   "velikost": "mala",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, horní police",
   "popis": "Vlak uvízne ve sněhu a Hercule Poirot má mezi cestujícími najít vraha.",
   "jazyk": "Čeština",
   "pridano": "2026-12-16"
@@ -286,6 +317,8 @@
   "stran": 650,
   "stav": "chci",
   "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Obývák, dolní police",
   "popis": "Na pouštní planetě Arrakis se bojuje o koření, bez kterého se necestuje mezi hvězdami.",
   "jazyk": "Čeština",
   "pridano": "2026-12-17"
@@ -304,6 +337,8 @@
   "stav": "prectena",
   "hodnoceni": 9,
   "velikost": "velka",
+  "domacnost": "Doma",
+  "umisteni": "Dětský pokoj",
   "popis": "Šest dětí ze tří sousedních statků a jejich obyčejné dny plné her.",
   "jazyk": "Čeština",
   "pridano": "2026-12-18"
@@ -320,6 +355,8 @@
   "stran": 100,
   "stav": "prectena",
   "velikost": "velka",
+  "domacnost": "Chalupa",
+  "umisteni": "Světnice",
   "popis": "Mravenec s puntíkovaným šátkem, práce všeho druhu.",
   "jazyk": "Čeština",
   "pridano": "2026-12-19"

@@ -81,7 +81,7 @@
       <div class="grid">${pole('serie', 'Série', k)}${cislo('dil', 'Díl', k, 1, 999)}${pole('zanr', 'Žánr (oddělené čárkou)', k)}${cislo('vek', 'Věk od', k, 1, 99)}</div>
       <div class="grid">${pole('vydavatel', 'Vydavatel', k)}${cislo('rok', 'Rok vydání', k, 0, 2100)}${cislo('stran', 'Počet stran', k, 1, 9999)}${pole('jazyk', 'Jazyk', k)}${pole('ilustrator', 'Ilustrace', k)}</div>
       <div class="grid">${vyber('stav', 'Čtení', [['', 'Neuvedeno'], ...Object.entries(STAV)], k.stav || '')}${cislo('hodnoceni', 'Hodnocení 1–10', k, 1, 10)}
-      ${vyber('velikost', 'Výška knížky', [['mala', 'Malá'], ['stredni', 'Střední'], ['velka', 'Velká']], k.velikost || 'stredni')}${pole('umisteni', 'Kde stojí', k, 'text', 'list="u-mista" placeholder="Pracovna, vyšší police"')}<datalist id="u-mista">${[...new Set(knihy.map(x => x.umisteni).filter(Boolean))].sort(cs).map(x => `<option value="${esc(x)}">`).join('')}</datalist></div>
+      ${vyber('velikost', 'Výška knížky', [['mala', 'Malá'], ['stredni', 'Střední'], ['velka', 'Velká']], k.velikost || 'stredni')}${pole('domacnost', 'Domácnost', nova ? {domacnost: dom || DOMACNOSTI[0]} : k, 'text', 'list="u-domy"')}<datalist id="u-domy">${domacnosti().map(x => `<option value="${esc(x)}">`).join('')}</datalist>${pole('umisteni', 'Knihovna, police', k, 'text', 'list="u-mista" placeholder="Pracovna, vyšší police"')}<datalist id="u-mista">${[...new Set(knihy.map(x => x.umisteni).filter(Boolean))].sort(cs).map(x => `<option value="${esc(x)}">`).join('')}</datalist></div>
       <label>Popis<textarea id="u-popis" rows="4">${esc(k.popis)}</textarea></label>
       <label>Poznámka (uvidí ji každý)<textarea id="u-poznamka" rows="2">${esc(k.poznamka)}</textarea></label>
       <div class="grid">${pole('odkaz', 'Odkaz na stránku knížky', k, 'url', 'placeholder="https://" pattern="https://.*"')}<label>Fotka obálky<input id="u-soubor" type="file" accept="image/*"></label></div>
@@ -109,11 +109,12 @@
     };
     $('u-form').onsubmit = e => { e.preventDefault(); proved(async () => {
       const v = i => $('u-' + i).value.trim(), z = {isbn: cisteIsbn()};
-      for (const i of ['nazev', 'autor', 'original', 'serie', 'vydavatel', 'jazyk', 'ilustrator', 'stav', 'velikost', 'umisteni', 'popis', 'poznamka', 'odkaz']) z[i] = v(i);
+      for (const i of ['nazev', 'autor', 'original', 'serie', 'vydavatel', 'jazyk', 'ilustrator', 'stav', 'velikost', 'domacnost', 'umisteni', 'popis', 'poznamka', 'odkaz']) z[i] = v(i);
       for (const i of ['dil', 'vek', 'rok', 'stran', 'hodnoceni']) z[i] = v(i) ? +v(i) : '';
       z.zanr = v('zanr').split(',').map(x => x.trim()).filter(Boolean);
       z.prani = $('u-prani').checked;
       z.pujceno = !z.prani && $('u-pujceno').checked;
+      if (z.prani) z.domacnost = z.umisteni = ''; else z.domacnost ||= DOMACNOSTI[0];
       const soubor = $('u-soubor').files[0];
       if (soubor) z.foto = await nahrajFotku(soubor, slug(z.nazev));
       await uloz(data => {
@@ -126,7 +127,9 @@
         for (const p in cil) if (cil[p] === '' || cil[p] === false || (Array.isArray(cil[p]) && !cil[p].length)) delete cil[p];
         return nova ? [...data, cil] : data.map((x, j) => j === i ? cil : x);
       }, `${nova ? 'Přidána' : 'Upravena'} knížka: ${z.nazev}`);
-      if (nova && z.prani !== (pohled === 'prani')) prepni(z.prani ? 'prani' : 'police');
+      // Nová knížka má být po uložení vidět, i když patří jinam, než je zrovna vybráno.
+      if (nova && z.prani) prepni('prani');
+      else if (nova) vyberMisto(dom && z.domacnost, knihovna === knihovnaK(z) ? knihovna : '');
     }); };
     if (!nova) $('u-smaz').onclick = e => {
       if (!e.target.dataset.jiste) { e.target.dataset.jiste = 1; e.target.textContent = 'Opravdu smazat?'; return; }
@@ -138,7 +141,7 @@
   s.mame = async id => {
     const nazev = knihy.find(k => k.id === id)?.nazev; $('stav').textContent = 'Ukládám…';
     try {
-      await uloz(data => data.map(k => { if (k.id !== id) return k; const {prani, ...x} = k; return {...x, pridano: dnes()}; }), `Do knihovny: ${nazev}`);
+      await uloz(data => data.map(k => { if (k.id !== id) return k; const {prani, ...x} = k; return {...x, domacnost: dom || DOMACNOSTI[0], pridano: dnes()}; }), `Do knihovny: ${nazev}`);
       $('stav').textContent = `${nazev} je v knihovně. Ostatním se změna ukáže asi za minutu.`;
     } catch (x) { $('stav').textContent = `Neuloženo. ${x.message}`; }
   };
