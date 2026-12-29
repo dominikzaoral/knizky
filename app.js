@@ -1,0 +1,144 @@
+'use strict';
+// Data jsou v knihy.json (popis polí je v README.md).
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const bez = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const DEMO = new URLSearchParams(location.search).has('ukazka');
+const BARVY = [['#1d4e6b', '#fff'], ['#a63a50', '#fff'], ['#f0b429', '#12303f'], ['#2f6b4f', '#fff'], ['#e8e1cf', '#12303f'],
+  ['#5b3f8c', '#fff'], ['#d9653b', '#12303f'], ['#22303a', '#fff'], ['#7fb7be', '#12303f'], ['#7a4a2b', '#fff']];
+const MOTIVY = [
+  '<circle cx="66" cy="34" r="20"/><path d="M0 100 34 50l18 24 14-16 34 42Z"/>',
+  '<path fill-rule="evenodd" d="M50 6a44 44 0 1 0 .1 0Zm16 8a34 34 0 1 1-.1 0Z"/><path d="m24 20 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>',
+  '<path d="M50 96C10 76 8 36 50 4c42 32 40 72 0 92Zm-2-74v66h4V22Z" fill-rule="evenodd"/>',
+  '<path d="M0 46q12-14 25 0t25 0 25 0 25 0v12q-12 14-25 0t-25 0-25 0-25 0Zm0 28q12-14 25 0t25 0 25 0 25 0v26H0Z"/>',
+  '<path d="m50 4 12 32 34 2-27 21 9 33-28-19-28 19 9-33L4 38l34-2Z"/>',
+  '<path d="M12 100V44h10V32h8v12h12V24l8-14 8 14v20h12V32h8v12h10v56H60V76a10 10 0 0 0-20 0v24Z"/>'];
+const VYSKA = {mala: 166, stredni: 190, velka: 216};
+const STAV = {prectena: 'Přečtená', rozectena: 'Rozečtená', chci: 'Chceme přečíst'};
+const pref = {get(k) { try { return localStorage.getItem('knizky.' + k); } catch { return null; } },
+  set(k, v) { try { v == null ? localStorage.removeItem('knizky.' + k) : localStorage.setItem('knizky.' + k, v); } catch {} }};
+
+let knihy = [], videt = [], chyba = '';
+let pohled = ['police', 'karty', 'seznam'].includes(pref.get('pohled')) ? pref.get('pohled') : 'police';
+const nahledy = {};   // čerstvě nahrané fotky, než je GitHub Pages zveřejní
+
+const hash = s => [...String(s)].reduce((a, c) => (a * 31 + c.codePointAt(0)) >>> 0, 7);
+const styl = k => { const [c, f] = BARVY[k.barva ? (k.barva - 1) % BARVY.length : hash(k.id) % BARVY.length] || BARVY[0]; return `--c:${c};--f:${f}`; };
+const knizek = n => `${n} ${n === 1 ? 'knížka' : n > 1 && n < 5 ? 'knížky' : 'knížek'}`;
+const prijmeni = k => String(k.autor || '').split(',')[0].trim().split(/\s+/).pop();
+const dilu = k => k.serie ? `${k.serie}${k.dil ? `, ${k.dil}. díl` : ''}` : '';
+const web = u => /^https:\/\//.test(u || '') ? u : '';
+const stitky = k => `${k.pujceno ? '<span class="tag">Půjčená</span>' : ''}${k.stav === 'rozectena' ? '<span class="tag plain">Rozečtená</span>' : ''}`;
+
+function obal(k) {
+  const f = nahledy[k.foto] || (k.foto && /^fotky\/[\w.-]+$/.test(k.foto) ? k.foto : '');
+  return `<span class="cover" style="${styl(k)}">${f ? `<img src="${esc(f)}" alt="" loading="lazy">`
+    : `<svg viewBox="0 0 100 100" aria-hidden="true">${MOTIVY[hash(k.id + 'm') % MOTIVY.length]}</svg><b>${esc(k.nazev)}</b><i>${esc(k.autor)}</i>`}</span>`;
+}
+
+const cs = (a, b) => String(a || '').localeCompare(String(b || ''), 'cs', {numeric: true});
+const podleAutora = (a, b) => !a.autor - !b.autor || cs(prijmeni(a), prijmeni(b)) || cs(a.autor, b.autor)
+  || cs(a.serie || a.nazev, b.serie || b.nazev) || (a.dil || 0) - (b.dil || 0);
+const RAZENI = {
+  autor: podleAutora, nazev: () => 0,
+  hodnoceni: (a, b) => (b.hodnoceni || 0) - (a.hodnoceni || 0),
+  stran: (a, b) => (a.stran || 99999) - (b.stran || 99999),
+  rok: (a, b) => (b.rok || 0) - (a.rok || 0),
+  pridano: (a, b) => cs(b.pridano, a.pridano)};
+
+function filtruj() {
+  const slova = bez($('f-text').value).split(/\s+/).filter(Boolean), z = $('f-zanr').value, v = +$('f-vek').value,
+    c = $('f-stav').value, m = $('f-misto').value, r = RAZENI[$('f-razeni').value] || podleAutora;
+  videt = knihy.filter(k => {
+    const text = bez([k.nazev, k.original, k.autor, k.ilustrator, k.serie, k.vydavatel, k.isbn, ...(k.zanr || [])].join(' '));
+    return slova.every(s => text.includes(s)) && (!z || (k.zanr || []).includes(z)) && (!v || (k.vek || 0) <= v)
+      && (!c || (c === 'ne' ? k.stav !== 'prectena' : k.stav === c)) && (!m || k.umisteni === m);
+  }).sort((a, b) => r(a, b) || cs(a.nazev, b.nazev));
+  $('zrus').hidden = !(slova.length || z || v || c || m);
+}
+
+const police = () => `<div class="shelf">${videt.map(k => {
+  const v = (VYSKA[k.velikost] || VYSKA.stredni) + hash(k.id) % 14, t = Math.round(Math.min(74, 28 + (k.stran || 200) / 18));
+  return `<button class="spine s${hash(k.id + 's') % 4}${k.pujceno ? ' off' : ''}" data-id="${esc(k.id)}" title="${esc(k.nazev)}" style="${styl(k)};--v:${v}px;--t:${t}px"><span><b>${esc(k.nazev)}</b><small>${k.pujceno ? 'půjčená' : esc(prijmeni(k))}</small></span></button>`;
+}).join('')}</div>`;
+const karty = () => `<div class="cards">${videt.map(k => `<button class="card" data-id="${esc(k.id)}">${obal(k)}<h3>${esc(k.nazev)}</h3>
+  <p>${esc(k.autor)}${k.serie ? `<br>${esc(dilu(k))}` : ''}</p>${stitky(k)}</button>`).join('')}</div>`;
+const seznam = () => `<table><thead><tr><th>Knížka</th><th>Autor</th><th class="opt">Série</th><th class="opt">Žánr</th><th class="opt">Stran</th><th class="opt">Čtení</th></tr></thead>
+  <tbody>${videt.map(k => `<tr data-id="${esc(k.id)}"><td><button data-id="${esc(k.id)}">${esc(k.nazev)}</button>${k.pujceno ? ' <span class="tag">Půjčená</span>' : ''}</td><td>${esc(k.autor)}</td>
+  <td class="opt">${esc(dilu(k))}</td><td class="opt">${esc((k.zanr || []).join(', '))}</td><td class="opt num">${k.stran ? +k.stran : ''}</td><td class="opt">${STAV[k.stav] || ''}</td></tr>`).join('')}</tbody></table>`;
+
+function kresli() {
+  filtruj();
+  document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === pohled));
+  $('pocet').textContent = chyba ? '' : videt.length === knihy.length ? knizek(knihy.length) : `${videt.length} z ${knihy.length}`;
+  $('losuj').disabled = !videt.length;
+  $('obsah').innerHTML = chyba ? `<div class="empty"><h2>Katalog se nenačetl</h2><p>${esc(chyba)}</p></div>`
+    : !knihy.length ? `<div class="empty"><h2>Knihovna zatím čeká na první knížku</h2><p>Knížky se přidávají ve Správě katalogu dole na stránce. Jak bude katalog vypadat plný, ukazuje <a href="?ukazka">ukázková knihovna</a>.</p></div>`
+    : !videt.length ? `<div class="empty"><h2>Tomuhle nic neodpovídá</h2><p>Zkus jiný žánr nebo kratší hledaný text, případně zrušit filtry.</p></div>`
+    : {police, karty, seznam}[pohled]();
+}
+function moznosti(select, vse, hodnoty) {
+  const byla = select.value, h = [...new Set(hodnoty.filter(Boolean))].sort(cs);
+  select.innerHTML = `<option value="">${vse}</option>` + h.map(x => `<option>${esc(x)}</option>`).join('');
+  select.value = h.includes(byla) ? byla : '';
+  select.closest('label').hidden = !h.length;
+}
+function nastav(data) {
+  knihy = data.filter(k => k && k.id && k.nazev); chyba = '';
+  moznosti($('f-zanr'), 'Všechny', knihy.flatMap(k => k.zanr || []));
+  moznosti($('f-misto'), 'Kdekoli', knihy.map(k => k.umisteni));
+  kresli();
+}
+
+function detail(id) {
+  const d = $('detail'), k = knihy.find(x => x.id === id);
+  if (!k) { if (d.open) d.close(); return; }
+  const i = videt.indexOf(k), serie = k.serie ? knihy.filter(x => x.serie === k.serie).sort((a, b) => (a.dil || 0) - (b.dil || 0)) : [];
+  const radky = [['Čtení', STAV[k.stav]], ['Naše hodnocení', k.hodnoceni && `${k.hodnoceni} z 10`], ['Žánr', (k.zanr || []).join(', ')], ['Věk', k.vek && `od ${k.vek} let`],
+    ['Počet stran', k.stran], ['Ilustrace', k.ilustrator], ['Vydavatel', k.vydavatel], ['Rok vydání', k.rok], ['Jazyk', k.jazyk], ['ISBN', k.isbn], ['Kde stojí', k.umisteni]].filter(r => r[1]);
+  d.innerHTML = `<div class="bar"><button data-jdi="${esc(videt[i - 1]?.id)}" ${i > 0 ? '' : 'disabled'}>Předchozí</button><button data-jdi="${esc(videt[i + 1]?.id)}" ${i >= 0 && i < videt.length - 1 ? '' : 'disabled'}>Další</button>
+    ${window.sprava?.zapnuta ? `<button data-uprav="${esc(k.id)}">Upravit</button>` : ''}<button class="end" data-zavri>Zavřít</button></div>
+  <div class="det"><div>${obal(k)}</div><div>
+    <div><h2 id="d-nazev">${esc(k.nazev)}</h2>${k.autor ? `<p class="aut">${esc(k.autor)}</p>` : ''}${k.original && k.original !== k.nazev ? `<p class="sub">V originále ${esc(k.original)}</p>` : ''}${k.pujceno ? '<p class="sub"><span class="tag">Teď je půjčená</span></p>' : ''}</div>
+    ${k.popis ? `<p class="pre">${esc(k.popis)}</p>` : ''}
+    <dl>${radky.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
+    ${serie.length ? `<div><h3>${esc(k.serie)}</h3><ul class="serie">${serie.map(x => `<li>${x === k ? `<b>${x.dil ? +x.dil + '. ' : ''}${esc(x.nazev)}</b>` : `<a href="#${esc(x.id)}">${x.dil ? +x.dil + '. ' : ''}${esc(x.nazev)}</a>`}</li>`).join('')}</ul></div>` : ''}
+    ${k.poznamka ? `<div><h3>Poznámka</h3><p class="pre">${esc(k.poznamka)}</p></div>` : ''}
+    ${web(k.odkaz) ? `<p><a href="${esc(web(k.odkaz))}" target="_blank" rel="noopener">Víc o knížce</a></p>` : ''}
+  </div></div>`;
+  if (!d.open) d.showModal();
+  d.scrollTop = 0;
+}
+const zHashe = () => detail(decodeURIComponent(location.hash.slice(1)));
+const jdi = id => { location.hash = id; };
+
+document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { pohled = b.dataset.view; pref.set('pohled', pohled); kresli(); });
+$('filtry').addEventListener('input', kresli);
+$('filtry').addEventListener('reset', () => setTimeout(kresli));
+$('filtry').addEventListener('submit', e => e.preventDefault());
+$('obsah').addEventListener('click', e => { const x = e.target.closest('[data-id]'); if (x) jdi(x.dataset.id); });
+// Přednost mají knížky, které jsou doma a ještě nejsou přečtené.
+$('losuj').onclick = () => {
+  const doma = videt.filter(k => !k.pujceno), nove = doma.filter(k => k.stav !== 'prectena'), z = [nove, doma, videt].find(x => x.length);
+  jdi(z[Math.floor(Math.random() * z.length)].id);
+};
+$('detail').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (e.target === $('detail') || b?.hasAttribute('data-zavri')) $('detail').close();
+  else if (b?.dataset.jdi) jdi(b.dataset.jdi);
+  else if (b?.dataset.uprav) { const id = b.dataset.uprav; $('detail').close(); window.sprava.formular(id); }
+});
+$('detail').addEventListener('close', () => { if (location.hash) history.replaceState(null, '', location.pathname + location.search); });
+$('detail').addEventListener('keydown', e => { const i = {ArrowLeft: 0, ArrowRight: 1}[e.key]; if (i !== undefined) $('detail').querySelectorAll('[data-jdi]')[i].click(); });
+addEventListener('hashchange', zHashe);
+$('kopie').onclick = async () => {
+  const t = videt.map(k => `${k.autor ? k.autor + ': ' : ''}${k.nazev}${k.serie ? ` (${dilu(k)})` : ''}`).join('\n');
+  try { await navigator.clipboard.writeText(t); $('stav').textContent = `Zkopírováno: ${knizek(videt.length)}`; }
+  catch { $('stav').textContent = 'Kopírování prohlížeč nepovolil.'; }
+};
+
+$('ukazka').hidden = !DEMO; $('sprava').hidden = DEMO;
+const nacteno = fetch(DEMO ? 'ukazka.json' : 'knihy.json', {cache: 'no-cache'})
+  .then(r => { if (!r.ok) throw new Error(`Server odpověděl ${r.status}.`); return r.json(); })
+  .then(d => { nastav(d); if (location.hash) zHashe(); })
+  .catch(e => { chyba = `Zkus stránku načíst znovu. ${e.message}`; kresli(); });

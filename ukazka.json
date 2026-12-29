@@ -1,0 +1,327 @@
+[
+ {
+  "id": "hobit",
+  "nazev": "Hobit",
+  "autor": "J. R. R. Tolkien",
+  "original": "The Hobbit",
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 9,
+  "stran": 310,
+  "stav": "prectena",
+  "hodnoceni": 9,
+  "velikost": "stredni",
+  "popis": "Pohodlný hobit Bilbo se nechá vylákat na výpravu s trpaslíky za dračím pokladem.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-01"
+ },
+ {
+  "id": "spolecenstvo-prstenu",
+  "nazev": "Společenstvo Prstenu",
+  "autor": "J. R. R. Tolkien",
+  "original": "The Fellowship of the Ring",
+  "serie": "Pán prstenů",
+  "dil": 1,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 420,
+  "stav": "prectena",
+  "hodnoceni": 10,
+  "velikost": "stredni",
+  "popis": "Frodo dostává prsten, který se musí zničit, a s osmi společníky vyráží na jih.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-02"
+ },
+ {
+  "id": "dve-veze",
+  "nazev": "Dvě věže",
+  "autor": "J. R. R. Tolkien",
+  "original": "The Two Towers",
+  "serie": "Pán prstenů",
+  "dil": 2,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 360,
+  "stav": "rozectena",
+  "velikost": "stredni",
+  "popis": "Společenstvo se rozpadlo a každý z jeho členů jde svou cestou.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-03"
+ },
+ {
+  "id": "navrat-krale",
+  "nazev": "Návrat krále",
+  "autor": "J. R. R. Tolkien",
+  "original": "The Return of the King",
+  "serie": "Pán prstenů",
+  "dil": 3,
+  "zanr": [
+   "Fantasy"
+  ],
+  "vek": 12,
+  "stran": 410,
+  "velikost": "stredni",
+  "popis": "Válka o Prsten vrcholí před branami Mordoru.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-04"
+ },
+ {
+  "id": "harry-potter-a-kamen-mudrcu",
+  "nazev": "Harry Potter a Kámen mudrců",
+  "autor": "J. K. Rowlingová",
+  "original": "Harry Potter and the Philosopher's Stone",
+  "serie": "Harry Potter",
+  "dil": 1,
+  "zanr": [
+   "Fantasy",
+   "Pro děti"
+  ],
+  "vek": 9,
+  "stran": 290,
+  "stav": "prectena",
+  "hodnoceni": 8,
+  "velikost": "stredni",
+  "popis": "Harry se v den jedenáctých narozenin dozví, že je čaroděj.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-05"
+ },
+ {
+  "id": "harry-potter-a-tajemna-komnata",
+  "nazev": "Harry Potter a Tajemná komnata",
+  "autor": "J. K. Rowlingová",
+  "original": "Harry Potter and the Chamber of Secrets",
+  "serie": "Harry Potter",
+  "dil": 2,
+  "zanr": [
+   "Fantasy",
+   "Pro děti"
+  ],
+  "vek": 9,
+  "stran": 290,
+  "stav": "chci",
+  "velikost": "stredni",
+  "popis": "V Bradavicích kdosi otevřel komnatu, o které se jen šeptalo.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-06"
+ },
+ {
+  "id": "maly-princ",
+  "nazev": "Malý princ",
+  "autor": "Antoine de Saint-Exupéry",
+  "original": "Le Petit Prince",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 96,
+  "stav": "prectena",
+  "hodnoceni": 9,
+  "velikost": "mala",
+  "popis": "Letec ztroskotaný v poušti potká chlapce z malé planetky.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-07"
+ },
+ {
+  "id": "r-u-r",
+  "nazev": "R.U.R.",
+  "autor": "Karel Čapek",
+  "zanr": [
+   "Divadlo",
+   "Sci-fi",
+   "Klasika"
+  ],
+  "vek": 14,
+  "stran": 110,
+  "velikost": "mala",
+  "popis": "Hra, která dala světu slovo robot.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-08"
+ },
+ {
+  "id": "valka-s-mloky",
+  "nazev": "Válka s mloky",
+  "autor": "Karel Čapek",
+  "zanr": [
+   "Sci-fi",
+   "Klasika"
+  ],
+  "vek": 14,
+  "stran": 260,
+  "stav": "chci",
+  "velikost": "stredni",
+  "popis": "Lidé objeví učenlivé mloky a naučí je víc, než by bylo zdrávo.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-09"
+ },
+ {
+  "id": "dasenka-cili-zivot-stenete",
+  "nazev": "Dášeňka čili život štěněte",
+  "autor": "Karel Čapek",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 3,
+  "stran": 90,
+  "stav": "prectena",
+  "hodnoceni": 8,
+  "velikost": "velka",
+  "popis": "Vyprávění o štěněti s vlastními fotografiemi a kresbami autora.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-10"
+ },
+ {
+  "id": "babicka",
+  "nazev": "Babička",
+  "autor": "Božena Němcová",
+  "zanr": [
+   "Klasika"
+  ],
+  "vek": 12,
+  "stran": 300,
+  "velikost": "stredni",
+  "popis": "Obrazy venkovského života kolem moudré a laskavé babičky.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-11"
+ },
+ {
+  "id": "rychle-sipy",
+  "nazev": "Rychlé šípy",
+  "autor": "Jaroslav Foglar",
+  "zanr": [
+   "Komiks",
+   "Pro děti"
+  ],
+  "vek": 8,
+  "stran": 320,
+  "stav": "prectena",
+  "hodnoceni": 8,
+  "velikost": "velka",
+  "popis": "Kreslené příběhy pěti chlapců z klubu, kteří hrají vždycky čestně.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-12"
+ },
+ {
+  "id": "saturnin",
+  "nazev": "Saturnin",
+  "autor": "Zdeněk Jirotka",
+  "zanr": [
+   "Humor",
+   "Klasika"
+  ],
+  "vek": 12,
+  "stran": 230,
+  "stav": "prectena",
+  "hodnoceni": 10,
+  "velikost": "stredni",
+  "popis": "Sluha s neobvyklými nápady obrátí život svého pána naruby.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-13",
+  "pujceno": true
+ },
+ {
+  "id": "stoparuv-pruvodce-po-galaxii",
+  "nazev": "Stopařův průvodce po Galaxii",
+  "autor": "Douglas Adams",
+  "original": "The Hitchhiker's Guide to the Galaxy",
+  "zanr": [
+   "Sci-fi",
+   "Humor"
+  ],
+  "vek": 12,
+  "stran": 200,
+  "stav": "rozectena",
+  "velikost": "mala",
+  "popis": "Země byla zbourána kvůli hyperprostorové dálnici a Arthur Dent má na sobě župan.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-14"
+ },
+ {
+  "id": "zlocin-a-trest",
+  "nazev": "Zločin a trest",
+  "autor": "Fjodor Michajlovič Dostojevskij",
+  "original": "Prestuplenije i nakazanije",
+  "zanr": [
+   "Klasika"
+  ],
+  "vek": 15,
+  "stran": 560,
+  "velikost": "stredni",
+  "popis": "Chudý student spáchá vraždu a zjišťuje, že před sebou neuteče.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-15"
+ },
+ {
+  "id": "vrazda-v-orient-expresu",
+  "nazev": "Vražda v Orient expresu",
+  "autor": "Agatha Christie",
+  "original": "Murder on the Orient Express",
+  "zanr": [
+   "Detektivka"
+  ],
+  "vek": 12,
+  "stran": 220,
+  "stav": "prectena",
+  "hodnoceni": 8,
+  "velikost": "mala",
+  "popis": "Vlak uvízne ve sněhu a Hercule Poirot má mezi cestujícími najít vraha.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-16"
+ },
+ {
+  "id": "duna",
+  "nazev": "Duna",
+  "autor": "Frank Herbert",
+  "original": "Dune",
+  "zanr": [
+   "Sci-fi"
+  ],
+  "vek": 14,
+  "stran": 650,
+  "stav": "chci",
+  "velikost": "velka",
+  "popis": "Na pouštní planetě Arrakis se bojuje o koření, bez kterého se necestuje mezi hvězdami.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-17"
+ },
+ {
+  "id": "deti-z-bullerbynu",
+  "nazev": "Děti z Bullerbynu",
+  "autor": "Astrid Lindgrenová",
+  "original": "Alla vi barn i Bullerbyn",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 6,
+  "stran": 240,
+  "stav": "prectena",
+  "hodnoceni": 9,
+  "velikost": "velka",
+  "popis": "Šest dětí ze tří sousedních statků a jejich obyčejné dny plné her.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-18"
+ },
+ {
+  "id": "ferda-mravenec",
+  "nazev": "Ferda Mravenec",
+  "autor": "Ondřej Sekora",
+  "zanr": [
+   "Pro děti",
+   "Klasika"
+  ],
+  "vek": 3,
+  "stran": 100,
+  "stav": "prectena",
+  "velikost": "velka",
+  "popis": "Mravenec s puntíkovaným šátkem, práce všeho druhu.",
+  "jazyk": "Čeština",
+  "pridano": "2026-12-19"
+ }
+]
