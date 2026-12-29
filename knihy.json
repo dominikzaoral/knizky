@@ -3241,5 +3241,19 @@
   "barva": 5,
   "velikost": "stredni",
   "pridano": "2026-12-29"
+ },
+ {
+  "id": "robinsoni-vesmiru",
+  "nazev": "Robinsoni vesmíru",
+  "autor": "František Běhounek",
+  "zanr": [
+   "Sci-fi",
+   "Klasika"
+  ],
+  "vek": 12,
+  "jazyk": "Čeština",
+  "velikost": "stredni",
+  "popis": "Posádka rakety letí rozbít kometu, která ohrožuje Zemi, a pak měsíce hledá cestu domů.",
+  "pridano": "2026-12-29"
  }
 ]
